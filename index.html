@@ -1,0 +1,2118 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hunar Badlo — Har hunar qeemati hota hai</title>
+<meta name="description" content="Hunar Badlo — Har hunar qeemati hota hai. Exchange skills with neighbours across Pakistan using Waqt Credits instead of money.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23031d40'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffffff' stroke-width='2.2'/%3E%3Cpath d='M16 10v6l4 2.5' fill='none' stroke='%23ffd30f' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#031d40;
+  --navy2:#053d60;
+  --teal:#0a7dbe;
+  --teal2:#065f46;
+  --amber:#ffd30f;
+  --amber-hover:#f0c200;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --ink:#16283c;
+  --muted:#526477;
+  --line:#dde6f0;
+  --red:#b3402e;
+  --radius:16px;
+  --shadow:0 4px 16px rgba(3,29,64,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.58;
+  overflow-x:clip;
+}
+body.bigfont{font-size:118%}
+body.urdu{font-family:"Noto Nastaliq Urdu","Segoe UI",system-ui,serif}
+body.urdu h1{line-height:1.85}
+body.urdu h2{line-height:1.8}
+body.urdu p,body.urdu .lead{line-height:2.0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* ===== Header ===== */
+header{
+  position:sticky;top:0;z-index:50;
+  background:#ffffff;
+  border-bottom:1.5px solid var(--line);
+  box-shadow:0 2px 12px rgba(3,29,64,.06);
+}
+.nav{
+  display:flex;align-items:center;gap:14px;
+  min-height:66px;padding:10px 0;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.18rem;color:var(--navy);
+  flex:none;white-space:nowrap;
+}
+.logo small{
+  display:block;font-size:.62rem;font-weight:700;
+  letter-spacing:1.8px;color:var(--teal);text-transform:uppercase;
+}
+.logo-mark{
+  width:40px;height:40px;border-radius:11px;
+  background:linear-gradient(135deg,var(--navy),var(--teal));
+  display:grid;place-items:center;flex:none;
+}
+.nav-links{
+  display:flex;gap:18px;
+  margin-inline-start:auto;
+  font-size:.92rem;font-weight:700;color:var(--muted);
+  white-space:nowrap;
+}
+.nav-links a:hover{color:var(--navy)}
+.nav-actions{
+  display:flex;align-items:center;gap:8px;flex:none;
+}
+.lang-toggle{
+  display:inline-flex;border:1.5px solid var(--line);
+  border-radius:999px;overflow:hidden;flex:none;background:#fff;
+}
+.lang-toggle button{
+  border:0;background:#fff;padding:7px 14px;
+  font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;color:var(--muted);
+  white-space:nowrap;
+}
+.lang-toggle button.active{background:var(--navy);color:#fff}
+
+/* ===== Buttons ===== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:0;cursor:pointer;font:inherit;font-weight:800;
+  border-radius:999px;padding:11px 20px;
+  background:var(--amber);color:var(--navy);
+  white-space:nowrap;
+}
+.btn:hover{background:var(--amber-hover)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--navy2)}
+.btn.teal{background:var(--teal2);color:#fff}
+.btn.teal:hover{background:#044a37}
+.btn.amber{background:var(--amber);color:var(--navy)}
+.btn.amber:hover{background:var(--amber-hover)}
+.btn.ghost{background:#fff;color:var(--navy);border:1.5px solid #cbd9e8}
+.btn.ghost:hover{border-color:var(--navy);background:#f8fafd}
+.btn.small{padding:8px 14px;font-size:.86rem}
+.btn.join-big{
+  width:100%;font-size:1.25rem;padding:18px 24px;
+  border-radius:16px;white-space:normal;text-align:center;
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:linear-gradient(120deg,#021435 0%,var(--navy) 48%,var(--navy2) 100%);
+  color:#fff;overflow:hidden;position:relative;
+}
+.skyline{
+  position:absolute;bottom:0;left:0;width:100%;height:120px;
+  opacity:.10;z-index:1;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:40px;
+  padding:50px 0 56px;align-items:center;position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;
+  background:rgba(255,211,15,.15);
+  border:1px solid rgba(255,211,15,.48);
+  padding:6px 14px;border-radius:999px;
+  font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  text-transform:uppercase;color:var(--amber);
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,50px);
+  line-height:1.14;margin:16px 0 14px;font-weight:800;color:#fff;
+}
+.hero h1 .hl{color:var(--amber)}
+.hero p.lead{font-size:1.06rem;color:#dce9f7;max-width:570px}
+.hero-cta{display:flex;gap:10px;margin:24px 0 26px;flex-wrap:wrap}
+.hero-cta .btn.ghost{background:#fff;color:var(--navy);border-color:#fff}
+.hero-cta .btn.navy{border:1.5px solid rgba(255,255,255,.45)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:580px}
+.hstat{
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:11px 13px;
+}
+.hstat b{display:block;font-size:1.25rem;color:#fff}
+.hstat span{font-size:.72rem;color:#c2d7ec;text-transform:uppercase;letter-spacing:.7px;font-weight:700}
+
+.hero-visual{
+  background:#fff;color:var(--ink);
+  border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.32);
+  padding:20px;
+}
+.hero-visual h3{font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.hero-visual .sub{font-size:.92rem;color:var(--muted);margin:4px 0 14px}
+.hero-scene{border-radius:14px;overflow:hidden;margin-bottom:14px;border:1px solid var(--line)}
+.hero-scene img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 38%}
+.chain-row{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 12px;border:1px solid var(--line);
+  border-radius:12px;margin-bottom:8px;background:#fbfcfe;
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;
+  display:grid;place-items:center;color:#fff;
+  font-weight:800;font-size:.9rem;flex:none;
+}
+.chain-row .who b{display:block;font-size:.95rem;color:var(--navy)}
+.chain-row .who span{font-size:.8rem;color:var(--muted)}
+.chain-row .gives{margin-inline-start:auto;text-align:end}
+.chain-row .gives b{color:var(--teal);font-size:.9rem;display:block}
+.chain-row .gives span{font-size:.78rem;color:var(--muted)}
+.hero-note{
+  display:flex;justify-content:space-between;align-items:center;
+  background:#edf7f3;border:1px solid #c6e6da;
+  border-radius:12px;padding:11px 14px;font-size:.92rem;
+}
+.hero-note b{color:var(--teal2)}
+
+/* ===== Sections & Cards ===== */
+section{padding:48px 0}
+.sec-head{max-width:760px;margin-bottom:26px}
+.sec-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;
+  text-transform:uppercase;color:var(--teal);
+}
+.sec-head h2{font-size:clamp(24px,3vw,34px);color:var(--navy);margin:6px 0 8px;line-height:1.22}
+.sec-head p{color:var(--muted);font-size:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;
+}
+.card h3{color:var(--navy);margin-bottom:8px;font-size:1.12rem}
+.card p{color:var(--muted);font-size:.95rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:800;
+  letter-spacing:.8px;text-transform:uppercase;
+  padding:3px 10px;border-radius:999px;
+  background:#fff4cc;color:#734f00;border:1px solid #f0cf65;
+}
+.tag.teal{background:#e6f4f0;color:var(--teal2);border-color:#bfe3d7}
+.tag.navy{background:#e8eff6;color:var(--navy);border-color:#cbd9e8}
+
+label.f{display:block;font-size:.86rem;font-weight:700;color:var(--navy);margin:14px 0 6px}
+input[type=text],select,textarea{
+  width:100%;font:inherit;padding:11px 14px;
+  border:1.5px solid #cbd9e8;border-radius:12px;
+  background:#fff;color:var(--ink);
+}
+input:focus,select:focus,textarea:focus{
+  outline:none;border-color:var(--teal);
+  box-shadow:0 0 0 3px rgba(10,125,190,.16);
+}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row>*{flex:1;min-width:170px}
+
+/* ===== Helper Panel ===== */
+.ai-panel{
+  background:linear-gradient(125deg,var(--navy),var(--navy2));
+  color:#fff;border-radius:20px;padding:30px;box-shadow:var(--shadow);
+}
+.ai-panel .tag{background:rgba(255,211,15,.18);color:var(--amber);border-color:rgba(255,211,15,.5)}
+.ai-panel h3{font-size:1.5rem;margin:10px 0 6px;color:#fff}
+.ai-panel p{color:#d5e4f2;font-size:.98rem;max-width:680px}
+.ai-input{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.ai-input input{flex:2;min-width:210px}
+.ai-input select{flex:1;min-width:170px}
+.ai-result{
+  margin-top:16px;background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:12px;padding:16px;display:none;
+}
+.conf-bar{height:10px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden;margin:8px 0 6px}
+.conf-fill{height:100%;background:var(--amber);border-radius:99px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eef5fc;padding:6px 12px;border-radius:999px;font-size:.84rem;cursor:pointer;
+}
+.chip:hover{background:var(--amber);color:var(--navy);border-color:var(--amber)}
+
+/* ===== 4-Step Flow & Skill Cards ===== */
+.big-step{display:flex;align-items:center;gap:12px;margin:26px 0 12px}
+.big-step:first-child{margin-top:0}
+.big-step .n{
+  width:38px;height:38px;border-radius:50%;
+  background:var(--amber);color:var(--navy);
+  font-weight:900;font-size:1.1rem;
+  display:grid;place-items:center;flex:none;
+}
+.big-step b{font-size:1.18rem;color:var(--navy)}
+
+.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.skill-grid .skill:nth-child(n+13){display:none}
+.skill-grid.show-all .skill{display:block}
+.skill{
+  border:2px solid var(--line);background:#fff;
+  border-radius:16px;padding:0 0 12px;overflow:hidden;
+  text-align:center;cursor:pointer;font:inherit;
+  box-shadow:0 2px 10px rgba(3,29,64,.05);
+}
+.skill:hover{border-color:var(--teal)}
+.skill.sel{
+  border-color:var(--amber);
+  outline:3px solid var(--amber);
+  background:#fff9db;
+}
+.skill .photo{
+  width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 32%;
+}
+.skill b{display:block;font-size:.96rem;padding:10px 8px 2px;color:var(--navy)}
+.skill .ur-name{display:block;padding:0 8px;font-size:.85rem;color:var(--teal);font-weight:700}
+
+.custom-box{
+  margin-top:22px;padding:18px;border-radius:14px;
+  background:#fffcf0;border:1.5px solid #f0dc98;
+}
+.credit-note{
+  margin-top:16px;padding:12px 14px;border-radius:12px;
+  background:#eef6fb;border:1px solid #cfe3f2;
+  color:var(--navy);font-size:.92rem;
+}
+
+/* ===== Match Section ===== */
+#matchSection{display:none}
+.match-chain{display:flex;align-items:stretch;flex-wrap:wrap;gap:6px;margin:18px 0}
+.mnode{
+  flex:1;min-width:165px;background:#fbfcfe;
+  border:1.5px solid var(--line);border-radius:14px;
+  padding:14px;text-align:center;
+}
+.mnode .photo{
+  width:100%;aspect-ratio:16/9;object-fit:cover;
+  border-radius:10px;margin-bottom:10px;
+}
+.mnode .avatar{margin:0 auto 8px;width:46px;height:46px;font-size:.95rem}
+.mnode b{color:var(--navy);display:block}
+.mnode span{font-size:.82rem;color:var(--muted);display:block}
+.mnode .svc{
+  margin-top:8px;background:#e8f5ef;color:var(--teal2);
+  font-weight:700;font-size:.84rem;padding:6px 8px;border-radius:8px;
+}
+.mnode .svc.credit-pay{background:#fff4cc;color:#734f00}
+.marrow{display:grid;place-items:center;padding:0 4px;color:var(--teal);font-weight:900;font-size:1.35rem}
+.score-line{
+  display:flex;justify-content:space-between;gap:12px;
+  font-size:.92rem;padding:8px 0;border-bottom:1px dashed var(--line);
+}
+.score-line b{color:var(--navy);text-align:end}
+
+/* ===== Community Board ===== */
+.filters{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:10px;margin-bottom:20px}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.person .banner{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 30%}
+.person-inner{padding:16px 18px 18px}
+.person-top{display:flex;gap:11px;align-items:center;margin-bottom:12px}
+.person-top b{color:var(--navy);font-size:1rem;display:block}
+.person-top span{font-size:.82rem;color:var(--muted)}
+.bal-badge{
+  margin-inline-start:auto;text-align:center;
+  background:#edf7f3;border:1px solid #c6e6da;
+  border-radius:10px;padding:5px 10px;flex:none;
+}
+.bal-badge b{color:var(--teal2);font-size:1.05rem;display:block;line-height:1.1}
+.bal-badge span{font-size:.66rem;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);font-weight:700}
+.trade{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.trade div{border-radius:10px;padding:9px 10px;font-size:.84rem}
+.trade .give{background:#edf7f3}
+.trade .need{background:#fff6dc}
+.trade small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.trade b{color:var(--navy)}
+.trade .pic-sm{
+  display:inline-block;width:30px;height:30px;border-radius:8px;
+  vertical-align:middle;margin-inline-end:6px;object-fit:cover;
+}
+.stars{color:#d98a00;letter-spacing:1.5px;font-size:.88rem}
+.person-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.area-pill{font-size:.76rem;font-weight:700;color:var(--navy);background:#e8eff6;padding:4px 10px;border-radius:999px}
+.rural-tag{
+  background:#e6f4f0;color:var(--teal2);border:1px solid #bfe3d7;
+  font-size:.68rem;font-weight:800;letter-spacing:.6px;
+  text-transform:uppercase;padding:2px 8px;border-radius:999px;
+}
+
+/* ===== Credits Portal ===== */
+.portal-grid{display:grid;grid-template-columns:.92fr 1.38fr;gap:20px;align-items:start}
+.balance-card{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  color:#fff;border-radius:18px;padding:24px;
+}
+.balance-card .amt{font-size:2.7rem;font-weight:800;line-height:1.15;margin-top:4px}
+.balance-card .amt small{font-size:1rem;font-weight:600;color:#cbe5f7}
+.bal-track{height:12px;background:rgba(255,255,255,.18);border-radius:99px;position:relative;margin:14px 0 6px;overflow:hidden}
+.bal-fill{position:absolute;top:0;bottom:0;left:0;border-radius:99px;background:var(--amber)}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th{
+  text-align:start;font-size:.72rem;letter-spacing:1px;
+  text-transform:uppercase;color:var(--muted);
+  padding:9px 8px;border-bottom:2px solid var(--line);
+}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.pos{color:var(--teal2);font-weight:800}
+.neg{color:var(--red);font-weight:800}
+.lb-row{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid var(--line)}
+.lb-rank{
+  width:28px;height:28px;border-radius:50%;
+  background:#e8eff6;color:var(--navy);font-weight:800;
+  display:grid;place-items:center;font-size:.82rem;flex:none;
+}
+.area-bar{display:grid;grid-template-columns:165px 1fr 70px;gap:10px;align-items:center;padding:7px 0;font-size:.88rem}
+.area-track{height:12px;background:#e8eff6;border-radius:99px;overflow:hidden}
+.area-fill{height:100%;background:linear-gradient(90deg,var(--navy2),var(--teal));border-radius:99px}
+.empty{color:var(--muted);text-align:center;padding:22px 10px;font-size:.94rem}
+.pending-item{
+  border:1.5px dashed #d99b00;background:#fffcf0;
+  border-radius:12px;padding:15px;margin-bottom:12px;
+}
+
+/* ===== How It Works & Metrics ===== */
+.step-num{
+  width:38px;height:38px;border-radius:11px;
+  background:var(--navy);color:var(--amber);
+  font-weight:900;display:grid;place-items:center;margin-bottom:12px;
+}
+.metric{
+  display:flex;justify-content:space-between;gap:10px;
+  padding:9px 0;border-bottom:1px dashed var(--line);font-size:.92rem;
+}
+.metric b{color:var(--navy);text-align:end}
+
+/* ===== Footer ===== */
+footer{background:#021435;color:#cfe0f0;padding:40px 0 88px;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer b{color:#fff}
+
+/* ===== Voice Guide, Captions, Toast ===== */
+.guide-bar{
+  position:fixed;bottom:16px;inset-inline-start:16px;z-index:98;
+  display:flex;gap:6px;align-items:center;
+  background:var(--navy);border-radius:999px;padding:6px;
+  box-shadow:0 10px 28px rgba(3,29,64,.35);
+  max-width:calc(100vw - 32px);
+}
+.guide-bar button{border:0;cursor:pointer;font:inherit;font-weight:800;border-radius:999px;padding:9px 15px;font-size:.88rem}
+.guide-main{background:var(--amber);color:var(--navy);display:inline-flex;align-items:center;gap:7px}
+.guide-stop{background:rgba(255,255,255,.16);color:#fff}
+.listen-btn{
+  display:inline-flex;align-items:center;gap:8px;margin-top:12px;
+  background:#fff;border:1.5px solid var(--navy);color:var(--navy);
+  font:inherit;font-size:.9rem;font-weight:800;
+  border-radius:999px;padding:8px 16px;cursor:pointer;
+}
+.listen-btn:hover{background:#eef4fa}
+.ai-panel .listen-btn{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.guide-highlight{outline:3px solid var(--amber);outline-offset:4px;border-radius:14px}
+
+.demo-caption{
+  position:fixed;bottom:78px;left:50%;transform:translateX(-50%);
+  background:rgba(2,20,53,.96);color:#fff;
+  padding:14px 22px;border-radius:14px;font-size:1.02rem;font-weight:700;
+  text-align:center;max-width:min(740px,92vw);z-index:97;
+  display:none;box-shadow:0 14px 36px rgba(0,0,0,.35);line-height:1.55;
+}
+.demo-caption.show{display:block}
+.demo-caption small{display:block;font-size:.75rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+
+.toast{
+  position:fixed;bottom:76px;left:50%;transform:translateX(-50%);
+  background:var(--navy);color:#fff;padding:12px 20px;border-radius:12px;
+  font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,.3);z-index:99;
+  max-width:min(520px,90vw);text-align:center;display:none;
+}
+.toast.show{display:block}
+
+/* ===== Responsive ===== */
+@media(max-width:980px){
+  .hero-grid,.grid2,.portal-grid{grid-template-columns:1fr}
+  .people,.grid3{grid-template-columns:1fr 1fr}
+  .filters{grid-template-columns:1fr 1fr}
+  .skill-grid{grid-template-columns:repeat(3,1fr)}
+  .nav-links{display:none}
+  .nav-actions{margin-inline-start:auto}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .wrap{padding:0 14px}
+  .nav{flex-wrap:wrap;gap:8px;padding:8px 0}
+  .logo{font-size:1.02rem}
+  .logo small{font-size:.55rem;letter-spacing:1.1px}
+  .logo-mark{width:34px;height:34px}
+  .nav-actions{width:100%;justify-content:space-between;gap:6px}
+  .nav-actions .btn.small{padding:7px 10px;font-size:.78rem}
+  .lang-toggle button{padding:6px 10px;font-size:.8rem}
+  .hero-grid{padding:28px 0 34px;gap:24px}
+  .hero-cta .btn{width:100%}
+  .ai-panel{padding:20px 16px}
+  .ai-input input,.ai-input select,.ai-input .btn{min-width:0;width:100%;flex:1 1 100%}
+  .row>*{min-width:0;flex:1 1 100%}
+  .card{padding:18px 14px}
+  .people,.grid3,.filters{grid-template-columns:1fr}
+  .skill-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .marrow{transform:rotate(90deg);width:100%;padding:2px}
+  .area-bar{grid-template-columns:110px 1fr 54px}
+  .big-step b{font-size:1.02rem}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="#ffd30f" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+      <span>Hunar Badlo<small data-t="subLogo">Har hunar qeemati hota hai</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#ai" data-t="navHelper">Your Helper</a>
+      <a href="#join" data-t="navJoin">Join</a>
+      <a href="#community" data-t="navComm">Community</a>
+      <a href="#portal" data-t="navPortal">Credits Portal</a>
+      <a href="#how" data-t="navHow">How It Works</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-toggle">
+        <button id="langEn" class="active" type="button" onclick="setLang('en')">English</button>
+        <button id="langUr" type="button" onclick="setLang('ur')">اردو</button>
+      </div>
+      <button class="btn small ghost" type="button" onclick="document.body.classList.toggle('bigfont')" data-t="largeText">Large Text</button>
+      <a class="btn small" href="#join" data-t="createCard">Create Free Card</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <svg class="skyline" viewBox="0 0 1440 150" preserveAspectRatio="none"><path fill="#ffffff" d="M0 150V95h70V60h45v35h60V40h50v55h70V75h55v20h65V30h45v65h70V65h50v30h60V45h55v50h70V70h45v25h65V35h50v60h70V80h55v15h60V50h50v45h70V65h45v30h65V40h55v55h70V75h50v20h60V55h55v40h70V150z"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" data-t="eyebrow">Pakistan &middot; Area by Area &middot; No Money Needed</span>
+      <h1><span data-t="heroH1a">Mohallay mein paisa nahi,</span><br><span class="hl" data-t="heroH1b">waqt chalta hai.</span></h1>
+      <p style="font-size:1.12rem;font-weight:800;color:var(--amber);margin:-4px 0 12px" data-t="tagline">Har hunar qeemati hota hai.</p>
+      <p class="lead" data-t="heroLead">Fatima Aunty stitches beautifully, but her child cannot do maths — and there is no money for tuition. So she stitches for Shazia, Shazia cooks for Imran, Imran repairs Ali's cycle, and Ali teaches her child maths. Nobody paid anybody. That is Hunar Badlo: your skill is your money, and your time is your wealth.</p>
+      <div class="hero-cta">
+        <a class="btn amber" href="#join" data-t="heroJoin">Join Your Area</a>
+        <a class="btn ghost" href="#ai" data-t="heroHelper">Try Your Helper</a>
+        <button class="btn navy" type="button" onclick="startAutoDemo()" id="autoDemoBtn" data-t="watchDemo">Watch Auto Demo</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b id="stMembers">0</b><span data-t="stMembers">Members</span></div>
+        <div class="hstat"><b id="stAreas">0</b><span data-t="stAreas">Areas Active</span></div>
+        <div class="hstat"><b id="stHours">0</b><span data-t="stHours">Hours Exchanged</span></div>
+        <div class="hstat"><b id="stSaved">Rs 0</b><span data-t="stSaved">Est. Saved</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <h3 data-t="liveChain">Live Exchange Chain</h3>
+      <p class="sub" data-t="liveChainSub">Four neighbours. Zero rupees. Everyone got help.</p>
+      <div class="hero-scene"><img src="images/hero.jpg" alt="A Pakistani mohalla at sunset — neighbours helping neighbours"></div>
+      <div id="heroChain"></div>
+      <div class="hero-note"><span data-t="moneySpent">Money spent by all four</span><b>Rs 0</b></div>
+    </div>
+  </div>
+</div>
+
+<section id="ai">
+  <div class="wrap">
+    <div class="ai-panel">
+      <span class="tag" data-t="offlineTag">Works Without Internet</span>
+      <h3 data-t="helperTitle">Bol ke batao — hum samajh jayenge</h3>
+      <p><span data-t="helperLead1">Reading is hard? Just say or type what you need — in Roman Urdu, Urdu script, or English. For example</span> <i id="helperEx">"meri cycle kharab hai"</i> <span data-t="helperLead2">— we understand you, find the right skill, and fill your card automatically.</span></p>
+      <div class="ai-input">
+        <select id="aiMode">
+          <option value="need" data-t="optNeed">Mujhe chahiye (I need)</option>
+          <option value="give" data-t="optGive">Main kar sakta/sakti hoon (I can do)</option>
+        </select>
+        <input type="text" id="aiText" placeholder="e.g. meri cycle kharab hai, theek karwani hai">
+        <button class="btn amber" type="button" onclick="runAI()" data-t="askHelper">Ask Helper</button>
+        <button class="btn ghost" type="button" id="speakBtn" onclick="voiceInput()" data-t="speakBtn">Speak</button>
+      </div>
+      <div class="chips">
+        <span class="chip" onclick="tryPhrase(this)">meri cycle kharab hai</span>
+        <span class="chip" onclick="tryPhrase(this)">bachay ko maths parhana hai</span>
+        <span class="chip" onclick="tryPhrase(this)">deewar banwani hai mistri chahiye</span>
+        <span class="chip" onclick="tryPhrase(this)">mehndi lagwani hai</span>
+        <span class="chip" onclick="tryPhrase(this)">doctor se mashwara chahiye</span>
+        <span class="chip" onclick="tryPhrase(this)">میری سائیکل خراب ہے</span>
+      </div>
+      <div class="ai-result" id="aiResult"></div>
+    </div>
+  </div>
+</section>
+
+<section id="join" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-t="joinKicker">Join Hunar Badlo</span>
+      <h2 data-t="joinH2">Your card. Four easy steps. Done.</h2>
+      <p data-t="joinLead">No account. No phone number. Just pick your area, tap the picture of what you can do, tap the picture of what you need, and press one button.</p>
+    </div>
+    <div class="card">
+      <div class="big-step"><span class="n">1</span><b data-t="step1">Apna ilaqa chunein / Choose your area</b></div>
+      <div class="row">
+        <div><label class="f" style="margin-top:0" data-t="nickLbl">Your nickname (optional)</label><input type="text" id="nick" placeholder="e.g. Ahmed Bhai — or leave blank"></div>
+        <div><label class="f" style="margin-top:0" data-t="cityLbl">District / City</label><select id="citySel" onchange="fillAreas()"></select></div>
+        <div><label class="f" style="margin-top:0" data-t="areaLbl">Area / Mohalla / Sector</label><select id="areaSel" onchange="toggleCustomArea()"></select></div>
+        <div id="customAreaWrap" style="display:none"><label class="f" style="margin-top:0" data-t="customAreaLbl">Your area name</label><input type="text" id="customArea" placeholder="e.g. Street 12, Model Town"></div>
+      </div>
+
+      <div class="big-step"><span class="n">2</span><b data-t="step2">Main ye kar sakta/sakti hoon — Skill you can give</b></div>
+      <div class="skill-grid" id="giveGrid"></div>
+      <button class="btn ghost small" id="moreGiveBtn" type="button" style="margin-top:12px" onclick="expandGrid('give')" data-t="seeMore">Aur skills dekhein / See more skills</button>
+
+      <div class="big-step"><span class="n">3</span><b data-t="step3">Mujhe ye chahiye — Help you need</b></div>
+      <div class="skill-grid" id="needGrid"></div>
+      <button class="btn ghost small" id="moreNeedBtn" type="button" style="margin-top:12px" onclick="expandGrid('need')" data-t="seeMore">Aur skills dekhein / See more skills</button>
+
+      <div class="custom-box">
+        <b style="color:var(--navy)" id="customTitle" data-t="customTitle">Your skill is not in the list? Add your own — there is no limit.</b>
+        <div class="row" style="margin-top:10px">
+          <input type="text" id="customSkillName" placeholder="e.g. Cake making, AC repair, Urdu tutoring...">
+          <select id="customSkillHours">
+            <option value="1" data-t="hr1">About 1 hour = 1 credit</option>
+            <option value="2" data-t="hr2">About 2 hours = 2 credits</option>
+            <option value="3" data-t="hr3">About 3 hours = 3 credits</option>
+            <option value="4" data-t="hr4">About 4 hours = 4 credits</option>
+            <option value="6" data-t="hr6">About 6 hours = 6 credits</option>
+          </select>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn small" type="button" onclick="addCustomSkill('give')" data-t="addGive">Add as my skill (I can do this)</button>
+          <button class="btn small navy" type="button" onclick="addCustomSkill('need')" data-t="addNeed">Add as my need (I need this)</button>
+        </div>
+      </div>
+
+      <div class="credit-note" data-t="creditRuleNote">Waqt Credits follow each skill's actual typical duration (e.g., Maths: 1 hr = 1 credit, Cooking: 2 hrs = 2 credits, Stitching: 3 hrs = 3 credits). New members start with 3 free credits so you can receive help before you give.</div>
+
+      <div class="big-step"><span class="n">4</span><b data-t="step4Lbl">Find your neighbours</b></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <button class="btn navy join-big" type="button" onclick="joinAndMatch()" data-t="step4Btn">4 — Mere log dhoondho / Find my people</button>
+        <button class="btn ghost small" type="button" onclick="playAudioFile('audio/welcome_ur.mp3')" data-t="listenUr">Listen in Urdu</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="matchSection">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-t="matchKicker">Smart Matching</span>
+      <h2 id="matchTitle">Your match</h2>
+      <p id="matchSub"></p>
+    </div>
+    <div class="card">
+      <div id="matchBody"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
+        <button class="btn" id="acceptBtn" type="button" onclick="acceptMatch()" data-t="acceptBtn">Accept This Exchange</button>
+        <button class="btn ghost" id="altBtn" type="button" onclick="showAlt()" data-t="altBtn">Show Another Match</button>
+        <button class="btn navy" id="parchiBtn" type="button" onclick="downloadParchi()" data-t="parchiBtn">Download Waqt Parchi (PNG)</button>
+        <button class="btn ghost" type="button" onclick="playAudioFile('audio/match_ur.mp3')" data-t="listenUr">Listen in Urdu</button>
+      </div>
+      <p style="color:var(--muted);font-size:.86rem;margin-top:14px">
+        <span data-t="acceptNote">Accepting creates a pending exchange in the Credits Portal. Credits move only after the work is confirmed complete.</span>
+        <span class="tag" data-t="simDemo">Simulated confirmation in demo</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-t="commKicker">Community Board</span>
+      <h2 data-t="commH2">Your people, near you</h2>
+      <p><span data-t="commLead">See who lives near you, what they can do, and what they need. Villages first, cities after.</span> <span class="tag" data-t="demoMembers">Demo data — sample members</span></p>
+    </div>
+    <div class="filters">
+      <input type="text" id="fSearch" placeholder="Search name or skill..." oninput="renderPeople()">
+      <select id="fCity" onchange="fillFilterAreas();renderPeople()"></select>
+      <select id="fArea" onchange="renderPeople()"></select>
+      <select id="fSkill" onchange="renderPeople()"></select>
+    </div>
+    <div class="people" id="peopleGrid"></div>
+    <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <button class="btn ghost small" type="button" onclick="resetDemo()" data-t="resetBtn">Reset Demo Data</button>
+      <span style="color:var(--muted);font-size:.88rem" data-t="demoFoot">Sample members are fictional and labelled as demo data, as required for honest prototyping.</span>
+    </div>
+  </div>
+</section>
+
+<section id="portal" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-t="portalKicker">Credits Portal</span>
+      <h2 data-t="portalH2">Every hour counts. Every credit is written down.</h2>
+      <p data-t="portalLead">Whoever gives more time earns more; whoever receives help spends credits. Everything is written here — so nobody only takes, and nobody is forgotten.</p>
+    </div>
+    <div class="portal-grid">
+      <div>
+        <div class="balance-card">
+          <label class="f" style="color:#cbe5f7;margin-top:0" data-t="viewAcct">Viewing account</label>
+          <select id="portalMember" onchange="renderPortal()"></select>
+          <div style="margin-top:18px;font-size:.8rem;letter-spacing:1.3px;text-transform:uppercase;color:#b8d4ea;font-weight:700" data-t="balTitle">Waqt Credit Balance</div>
+          <div class="amt" id="portalBalance">0 <small>Waqt Credits</small></div>
+          <div class="bal-track"><div class="bal-fill" id="balFill" style="width:0%"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:.78rem;color:#c2d7ec"><span data-t="floorLbl">Floor: -3</span><span id="balHint"></span><span>+5</span></div>
+          <p style="color:#dce9f7;font-size:.88rem;margin-top:12px" id="portalMeta"></p>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h3 data-t="topContrib">Top Contributors</h3>
+          <div id="leaderboard"></div>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="margin-bottom:18px">
+          <h3 data-t="pendingH3">Pending Exchanges</h3>
+          <p style="margin-bottom:14px"><span data-t="pendingSub">Work finished? Only then do credits move.</span> <span class="tag" data-t="simConf">Simulated confirmation</span></p>
+          <div id="pendingList"></div>
+        </div>
+        <div class="card" style="margin-bottom:18px">
+          <h3 data-t="historyH3">Transaction History</h3>
+          <div id="historyWrap" class="table-wrap"></div>
+        </div>
+        <div class="card">
+          <h3 data-t="areaCircH3">Area-Wise Credit Circulation</h3>
+          <p style="margin-bottom:12px" data-t="areaCircSub">Which areas are helping each other the most — and where new members are needed.</p>
+          <div id="areaCirculation"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-t="howKicker">How It Works</span>
+      <h2 data-t="howH2">Easy to use. Built with care.</h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="step-num">1</div><h3 data-t="h1t">Give your skill</h3><p data-t="h1p">Silai, maths, cycle repair, cooking, farming, or doctor advice — whatever you know, someone near you needs it.</p></div>
+      <div class="card"><div class="step-num">2</div><h3 data-t="h2t">We understand your words</h3><p data-t="h2p">Say or write what you need in Roman Urdu, Urdu script, or English — no reading English menus required.</p></div>
+      <div class="card"><div class="step-num">3</div><h3 data-t="h3t">We find your circle</h3><p data-t="h3p">Sometimes two people swap directly. Sometimes three or four neighbours complete the circle, or credits bridge the gap.</p></div>
+      <div class="card"><div class="step-num">4</div><h3 data-t="h4t">Fair time-based credits</h3><p data-t="h4p">Credits reflect actual work duration. You give more hours, you earn more. Balance floor of -3 keeps it fair for all.</p></div>
+      <div class="card"><div class="step-num">5</div><h3 data-t="h5t">From Tharparkar to Chitral</h3><p data-t="h5p">165 districts across all of Pakistan with rural districts first — every village and mohalla is its own branch.</p></div>
+      <div class="card"><div class="step-num">6</div><h3 data-t="h6t">Made for people technology forgot</h3><p data-t="h6p">No bank account. No password. No internet needed for core use. Just your skill, your neighbours, and your time.</p></div>
+    </div>
+
+    <div class="grid2" style="margin-top:20px">
+      <div class="card">
+        <span class="tag teal" data-t="mlTag">How Your Helper Understands</span>
+        <h3 style="margin-top:12px" data-t="mlH3">Transparent in-browser language helper</h3>
+        <div class="metric"><span data-t="mlM">Method</span><b data-t="mlMv">Multinomial Naive Bayes (from scratch in JS)</b></div>
+        <div class="metric"><span data-t="mlT">Training examples</span><b id="mTrain">—</b></div>
+        <div class="metric"><span data-t="mlC">Skill classes</span><b id="mClasses">—</b></div>
+        <div class="metric"><span data-t="mlA">Held-out test accuracy (live)</span><b id="mAcc">—</b></div>
+        <div class="metric"><span data-t="mlR">Runs</span><b data-t="mlRv">100% offline in browser (no API key)</b></div>
+        <p style="margin-top:12px" data-t="mlNote">Trained live at page load on labelled Roman Urdu, Urdu script, and English phrases across all 33 skills. Accuracy above is evaluated live on unseen held-out test phrases.</p>
+      </div>
+      <div class="card">
+        <span class="tag navy" data-t="honTag">Honest Engineering</span>
+        <h3 style="margin-top:12px" data-t="honH3">Honest labels &amp; prototype scope</h3>
+        <div class="metric"><span data-t="hon1">Language understanding</span><b data-t="hon1v">Real Naive Bayes ML classifier</b></div>
+        <div class="metric"><span data-t="hon2">Chain matching</span><b data-t="hon2v">Transparent graph cycle-search algorithm</b></div>
+        <div class="metric"><span data-t="hon3">Voice guide</span><b data-t="hon3v">Bundled MP3 Urdu &amp; English recordings</b></div>
+        <div class="metric"><span data-t="hon4">Sample members &amp; rates</span><b data-t="hon4v">Fictional demo data, clearly labelled</b></div>
+        <div class="metric"><span data-t="hon5">Work confirmation</span><b data-t="hon5v">Simulated in single-device prototype</b></div>
+        <p style="margin-top:12px" data-t="honNote">No phone number, bank account, or server upload is requested. Real-world deployment would add identity verification, safety vetting, and dispute resolution.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div style="max-width:460px">
+      <b style="font-size:1.1rem">Hunar Badlo</b>
+      <p style="margin-top:4px;color:var(--amber);font-weight:700" data-t="tagline">Har hunar qeemati hota hai.</p>
+      <p style="margin-top:8px" data-t="footMsg">Technology forgot these people. But they never forgot each other.</p>
+    </div>
+    <div>
+      <b data-t="footNotes">Prototype Notes</b>
+      <p style="margin-top:8px" data-t="footNotesP">Demo data is fictional and labelled.<br>Savings are estimates from sample rates.<br>Confirmation is simulated in this demo.<br>Core features work without internet.</p>
+    </div>
+    <div>
+      <b data-t="footRule">Rule of the Bank</b>
+      <p style="margin-top:8px" data-t="footRuleP">Your skill is your money.<br>Actual hours given = Waqt Credits earned.<br>Every skill. Every person. Equal dignity.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="guide-bar" role="region" aria-label="Voice guide">
+  <button class="guide-main" type="button" onclick="startGuide()">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+    <span id="guideLabel">Listen to Guide</span>
+  </button>
+  <button class="guide-stop" type="button" onclick="stopGuide()" id="guideStop">Stop</button>
+</div>
+<div class="demo-caption" id="demoCaption"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+/* ============ SKILLS DATA (33 BUILT-IN + UNLIMITED CUSTOM) ============ */
+var BUILTIN_SKILLS=[
+ {id:"silai",name:"Silai / Tailoring",ur:"Silai",mono:"SI",color:"#8e44ad",urScript:"سلائی",job:3,rate:600},
+ {id:"maths",name:"Maths Tutoring",ur:"Maths parhana",mono:"MA",color:"#2471a3",urScript:"ریاضی",job:1,rate:800},
+ {id:"cycle",name:"Cycle Repair",ur:"Cycle theek karna",mono:"CY",color:"#b9770e",urScript:"سائیکل مرمت",job:1,rate:500},
+ {id:"khana",name:"Cooking",ur:"Khana pakana",mono:"KH",color:"#c0392b",urScript:"کھانا پکانا",job:2,rate:700},
+ {id:"plumbing",name:"Plumbing",ur:"Nal theek karna",mono:"PL",color:"#1a7f64",urScript:"نل کی مرمت",job:2,rate:900},
+ {id:"computer",name:"Computer Help",ur:"Computer madad",mono:"CO",color:"#2e4057",urScript:"کمپیوٹر مدد",job:2,rate:1000},
+ {id:"english",name:"English Tutoring",ur:"Angrezi parhana",mono:"EN",color:"#6c3483",urScript:"انگریزی",job:1,rate:800},
+ {id:"haircut",name:"Haircut",ur:"Bal katna",mono:"HA",color:"#935116",urScript:"بال کاٹنا",job:1,rate:400},
+ {id:"safai",name:"House Cleaning",ur:"Ghar ki safai",mono:"SA",color:"#117a8b",urScript:"گھر کی صفائی",job:2,rate:500},
+ {id:"bazaar",name:"Bazaar / Grocery Run",ur:"Bazaar ka kaam",mono:"BA",color:"#7d6608",urScript:"بازار کا کام",job:1,rate:300},
+ {id:"bachay",name:"Childcare",ur:"Bachon ki dekh bhal",mono:"BC",color:"#a93226",urScript:"بچوں کی دیکھ بھال",job:3,rate:600},
+ {id:"bijli",name:"Electrician",ur:"Bijli ka kaam",mono:"BI",color:"#9a7d0a",urScript:"بجلی کا کام",job:2,rate:900},
+ {id:"kadhai",name:"Embroidery",ur:"Kadhai",mono:"KA",color:"#ad1457",urScript:"کڑھائی",job:4,rate:700},
+ {id:"mehndi",name:"Mehndi",ur:"Mehndi lagana",mono:"ME",color:"#6a1b4d",urScript:"مہندی",job:2,rate:600},
+ {id:"driving",name:"Driving / Ride",ur:"Gaari chalana",mono:"DR",color:"#37474f",urScript:"گاڑی چلانا",job:2,rate:800},
+ {id:"mobile",name:"Mobile Repair",ur:"Mobile theek karna",mono:"MO",color:"#283593",urScript:"موبائل مرمت",job:2,rate:900},
+ {id:"mason",name:"Mason / Construction",ur:"Mistri ka kaam",mono:"MS",color:"#795548",urScript:"مستری کا کام",job:6,rate:1000},
+ {id:"carpenter",name:"Carpenter",ur:"Lakri ka kaam",mono:"CA",color:"#6d4c41",urScript:"بڑھئی کا کام",job:4,rate:900},
+ {id:"painter",name:"Painter",ur:"Rang karna",mono:"PA",color:"#00838f",urScript:"رنگ کرنا",job:5,rate:800},
+ {id:"farming",name:"Farming Help",ur:"Kheti baari",mono:"FA",color:"#558b2f",urScript:"کھیتی باڑی",job:6,rate:600},
+ {id:"livestock",name:"Livestock Care",ur:"Janwaron ki dekh bhal",mono:"LI",color:"#827717",urScript:"جانوروں کی دیکھ بھال",job:3,rate:600},
+ {id:"quran",name:"Quran Teaching",ur:"Quran parhana",mono:"QU",color:"#00695c",urScript:"قرآن پڑھانا",job:1,rate:500},
+ {id:"form",name:"Form / Documents Help",ur:"Form bharna",mono:"FO",color:"#4527a0",urScript:"فارم بھرنا",job:1,rate:500},
+ {id:"elderly",name:"Elderly Care",ur:"Buzurgon ki dekh bhal",mono:"EL",color:"#ad1457",urScript:"بزرگوں کی دیکھ بھال",job:3,rate:600},
+ {id:"doctor",name:"Doctor / Health Advice",ur:"Doctor se mashwara",mono:"DO",color:"#0277bd",urScript:"ڈاکٹر سے مشورہ",job:1,rate:1500},
+ {id:"engineer",name:"Engineer Advice",ur:"Engineer se mashwara",mono:"EG",color:"#37474f",urScript:"انجینئر سے مشورہ",job:2,rate:1500},
+ {id:"lawyer",name:"Legal Guidance",ur:"Qanooni mashwara",mono:"LA",color:"#4a148c",urScript:"قانونی مشورہ",job:1,rate:1500},
+ {id:"accountant",name:"Accounts / Tax Help",ur:"Hisab kitab",mono:"AC",color:"#00695c",urScript:"حساب کتاب",job:2,rate:1200},
+ {id:"designer",name:"Graphic Design",ur:"Design banana",mono:"GD",color:"#c2185b",urScript:"گرافک ڈیزائن",job:3,rate:1200},
+ {id:"video",name:"Video Editing",ur:"Video banana",mono:"VE",color:"#283593",urScript:"ویڈیو ایڈیٹنگ",job:3,rate:1200},
+ {id:"science",name:"Science Tutoring",ur:"Science parhana",mono:"SC",color:"#00838f",urScript:"سائنس پڑھانا",job:1,rate:800},
+ {id:"ielts",name:"IELTS / Exam Prep",ur:"Imtihan ki tayyari",mono:"IE",color:"#4527a0",urScript:"امتحان کی تیاری",job:2,rate:1000},
+ {id:"translation",name:"Translation",ur:"Tarjuma karna",mono:"TR",color:"#6a1b4d",urScript:"ترجمہ کرنا",job:2,rate:900}
+];
+var SKILL_AUDIO_IDS={silai:1,maths:1,cycle:1,khana:1,plumbing:1,computer:1,english:1,haircut:1,safai:1,bazaar:1,bachay:1,bijli:1};
+var SKILLS=BUILTIN_SKILLS.slice();
+
+function skill(id){
+ for(var i=0;i<SKILLS.length;i++)if(SKILLS[i].id===id)return SKILLS[i];
+ return {id:id||"unknown",name:id||"Custom Skill",ur:id||"Skill",mono:"SK",color:"#053d60",urScript:id||"ہنر",job:1,rate:600,img:"images/community.jpg"};
+}
+function skillImgSrc(s){
+ if(!s)return "images/community.jpg";
+ if(s.img)return s.img;
+ return "images/skill_"+s.id+".jpg";
+}
+function skillLabel(s){return LANG==="ur"?s.urScript:s.name}
+function fmtHours(h){
+ if(LANG==="ur")return "تقریباً "+h+(h===1?" گھنٹہ = ":" گھنٹے = ")+h+" کریڈٹ";
+ return "About "+h+(h===1?" hr = ":" hrs = ")+h+(h===1?" credit":" credits");
+}
+
+/* ============ ALL OF PAKISTAN: 165 DISTRICTS, 7 PROVINCES/TERRITORIES ============ */
+var PROVINCES={
+ "Punjab":["Attock","Bahawalnagar","Bahawalpur","Bhakkar","Chakwal","Chiniot","Dera Ghazi Khan","Faisalabad","Gujranwala","Gujrat","Hafizabad","Jhang","Jhelum","Kasur","Khanewal","Khushab","Lahore","Layyah","Lodhran","Mandi Bahauddin","Mianwali","Multan","Muzaffargarh","Nankana Sahib","Narowal","Okara","Pakpattan","Rahim Yar Khan","Rajanpur","Rawalpindi","Sahiwal","Sargodha","Sheikhupura","Sialkot","Talagang","Toba Tek Singh","Vehari","Wazirabad","Murree","Kot Addu","Taunsa"],
+ "Sindh":["Badin","Dadu","Ghotki","Hyderabad","Jacobabad","Jamshoro","Karachi Central","Karachi East","Karachi South","Karachi West","Kashmore","Khairpur","Korangi","Larkana","Malir","Matiari","Mirpur Khas","Naushahro Feroze","Qambar Shahdadkot","Sanghar","Shaheed Benazirabad","Shikarpur","Sujawal","Sukkur","Tando Allahyar","Tando Muhammad Khan","Tharparkar","Thatta","Umerkot","Keamari"],
+ "Khyber Pakhtunkhwa":["Abbottabad","Bajaur","Bannu","Battagram","Buner","Charsadda","Chitral Lower","Chitral Upper","Dera Ismail Khan","Hangu","Haripur","Karak","Khyber","Kohat","Kohistan Lower","Kohistan Upper","Kolai-Palas","Kurram","Lakki Marwat","Lower Dir","Malakand","Mansehra","Mardan","Mohmand","North Waziristan","Nowshera","Orakzai","Peshawar","Shangla","South Waziristan Lower","South Waziristan Upper","Swabi","Swat","Tank","Torghar","Upper Dir"],
+ "Balochistan":["Awaran","Barkhan","Bolan","Chagai","Chaman","Dera Bugti","Duki","Gwadar","Harnai","Hub","Jafarabad","Jhal Magsi","Kachhi","Kalat","Kech","Kharan","Khuzdar","Killa Abdullah","Killa Saifullah","Kohlu","Lasbela","Loralai","Mastung","Musakhel","Naseerabad","Nushki","Panjgur","Pishin","Quetta","Sherani","Sibi","Sohbatpur","Surab","Usta Muhammad","Washuk","Zhob","Ziarat"],
+ "Gilgit-Baltistan":["Astore","Diamer","Ghanche","Ghizer","Gilgit","Hunza","Kharmang","Nagar","Shigar","Skardu"],
+ "Azad Kashmir":["Bagh","Bhimber","Hattian Bala","Haveli","Kotli","Mirpur","Muzaffarabad","Neelum","Poonch","Sudhnuti"],
+ "Islamabad Capital Territory":["Islamabad"]
+};
+var ISLAMABAD_SECTORS=["G-9","I-10","Bhara Kahu","Tarnol","G-13","Koral Town","B-17","C-15","C-16","D-12","E-7","E-8","E-9","E-11","E-12","E-16","E-17","F-5","F-6","F-7","F-8","F-9","F-10","F-11","F-12","F-14","F-15","F-16","F-17","G-5","G-6","G-7","G-8","G-10","G-11","G-12","G-14","G-15","G-16","H-8","H-9","H-10","H-11","H-12","H-13","I-8","I-9","I-11","I-12","I-14","I-15","I-16","Chak Shahzad","Golra","Sohan","Tarli Kalan"];
+
+/* Canonical rural priority list: value matches exact PROVINCES district name */
+var RURAL_PRIORITY=[
+ {val:"Tharparkar",label:"Tharparkar (Sindh) — Rural"},
+ {val:"Umerkot",label:"Umerkot (Sindh) — Rural"},
+ {val:"Badin",label:"Badin (Sindh) — Rural"},
+ {val:"Rajanpur",label:"Rajanpur (Punjab) — Rural"},
+ {val:"Muzaffargarh",label:"Muzaffargarh (Punjab) — Rural"},
+ {val:"Layyah",label:"Layyah (Punjab) — Rural"},
+ {val:"Bhakkar",label:"Bhakkar (Punjab) — Rural"},
+ {val:"Jhang",label:"Jhang (Punjab) — Rural"},
+ {val:"Chitral Lower",label:"Chitral Lower (KP) — Rural"},
+ {val:"Kohistan Lower",label:"Kohistan Lower (KP) — Rural"},
+ {val:"Upper Dir",label:"Upper Dir (KP) — Rural"},
+ {val:"Bannu",label:"Bannu (KP) — Rural"},
+ {val:"Khuzdar",label:"Khuzdar (Balochistan) — Rural"},
+ {val:"Kech",label:"Turbat / Kech (Balochistan) — Rural"},
+ {val:"Zhob",label:"Zhob (Balochistan) — Rural"},
+ {val:"Hunza",label:"Hunza (GB) — Rural"},
+ {val:"Skardu",label:"Skardu (GB) — Rural"},
+ {val:"Bagh",label:"Bagh (AJK) — Rural"}
+];
+var RURAL_SET={};
+RURAL_PRIORITY.forEach(function(r){RURAL_SET[r.val]=1});
+RURAL_SET["Chitral Upper"]=1;RURAL_SET["Kohistan Upper"]=1;
+
+var AREAS={
+ "Tharparkar":["Mithi","Islamkot","Diplo","Chachro","Nagarparkar"],
+ "Umerkot":["Umerkot Town","Kunri","Samaro","Pithoro"],
+ "Badin":["Badin Town","Tando Bago","Matli","Golarchi"],
+ "Rajanpur":["Rajanpur Town","Jampur","Rojhan","Fazilpur"],
+ "Muzaffargarh":["Muzaffargarh Town","Alipur","Jatoi","Kot Addu"],
+ "Layyah":["Layyah Town","Karor Lal Esan","Chaubara"],
+ "Bhakkar":["Bhakkar Town","Darya Khan","Kallur Kot","Mankera"],
+ "Jhang":["Jhang Sadar","Shorkot","Ahmadpur Sial","18 Hazari"],
+ "Chitral Lower":["Chitral Town","Drosh","Ayun","Garam Chashma"],
+ "Chitral Upper":["Booni","Mastuj","Torkhow","Mulkhow"],
+ "Kohistan Lower":["Pattan","Palas","Kandia","Seo"],
+ "Kohistan Upper":["Dassu","Harban","Shatial","Kandia"],
+ "Upper Dir":["Dir Town","Wari","Sheringal","Barawal"],
+ "Bannu":["Bannu Town","Domel","Kakki","Mamash Khel"],
+ "Khuzdar":["Khuzdar Town","Wadh","Nal","Zehri"],
+ "Kech":["Turbat Town","Tump","Buleda","Mand"],
+ "Zhob":["Zhob Town","Qamar Din Karez","Ashwat"],
+ "Hunza":["Karimabad","Aliabad","Gulmit","Sost"],
+ "Skardu":["Skardu Town","Shigar","Kharmang","Gamba"],
+ "Bagh":["Bagh Town","Dhirkot","Hari Ghel","Rera"],
+ "Islamabad":ISLAMABAD_SECTORS,
+ "Rawalpindi":["Raja Bazaar","Satellite Town","Adiala Road","Chaklala","Dhoke Kala Khan"],
+ "Lahore":["Ichhra","Shahdara","Township","Baghbanpura","Mughalpura"],
+ "Karachi West":["Orangi Town","Manghopir","SITE","Mominabad"],
+ "Karachi Central":["North Nazimabad","Nazimabad","Gulberg","Liaquatabad"],
+ "Karachi East":["Gulshan-e-Iqbal","Jamshed Town","Bahadurabad","PECHS"],
+ "Karachi South":["Lyari","Saddar","Clifton","Defence"],
+ "Korangi":["Korangi","Landhi","Shah Faisal Colony","Model Colony"],
+ "Malir":["Malir Town","Bin Qasim","Gadap","Shah Latif Town"],
+ "Keamari":["Keamari","Baldia Town","Mauripur","Hawksbay"],
+ "Peshawar":["Hayatabad","Tehkal","Warsak Road","Hashtnagri"],
+ "Faisalabad":["Ghulam Muhammad Abad","Millat Town","Samanabad"],
+ "Multan":["Shah Rukn-e-Alam","New Multan","Gulgasht"],
+ "Quetta":["Satellite Town Quetta","Brewery Road","Sariab Road"]
+};
+var KARACHI_DISTRICTS={"Karachi":1,"Karachi Central":1,"Karachi East":1,"Karachi South":1,"Karachi West":1,"Korangi":1,"Malir":1,"Keamari":1};
+function cityNorm(c){
+ if(!c)return "";
+ var s=String(c).replace(/\s*\([^)]*\)\s*$/,"").trim();
+ if(s==="Chitral")return "Chitral Lower";
+ if(s==="Kohistan")return "Kohistan Lower";
+ if(s==="Turbat")return "Kech";
+ return s;
+}
+function cityGroup(c){
+ var n=cityNorm(c);
+ if(KARACHI_DISTRICTS[n])return "Karachi";
+ if(n==="Chitral Lower"||n==="Chitral Upper")return "Chitral";
+ if(n==="Kohistan Lower"||n==="Kohistan Upper")return "Kohistan";
+ return n;
+}
+function isRuralCity(c){return !!RURAL_SET[cityNorm(c)]}
+
+var AV_COLORS=["#065f46","#0a7dbe","#8e44ad","#b9770e","#c0392b","#1a7f64","#6c3483","#935116","#117a8b","#031d40"];
+function seedPeople(){return [
+ {id:"p1",name:"Fatima Aunty",city:"Islamabad",area:"G-9",gives:"silai",needs:"maths",bal:2,trust:5},
+ {id:"p2",name:"Shazia Baji",city:"Islamabad",area:"G-9",gives:"khana",needs:"silai",bal:1,trust:5},
+ {id:"p3",name:"Imran Bhai",city:"Islamabad",area:"G-9",gives:"cycle",needs:"khana",bal:0,trust:4},
+ {id:"p4",name:"Ali Student",city:"Islamabad",area:"G-9",gives:"maths",needs:"cycle",bal:1,trust:4},
+ {id:"p5",name:"Rashid Plumber",city:"Islamabad",area:"I-10",gives:"plumbing",needs:"safai",bal:3,trust:4},
+ {id:"p6",name:"Nazia Baji",city:"Islamabad",area:"I-10",gives:"safai",needs:"bachay",bal:-1,trust:5},
+ {id:"p7",name:"Hira Teacher",city:"Islamabad",area:"Bhara Kahu",gives:"english",needs:"computer",bal:2,trust:5},
+ {id:"p8",name:"Usman Tech",city:"Rawalpindi",area:"Satellite Town",gives:"computer",needs:"english",bal:0,trust:4},
+ {id:"p9",name:"Baba Jee",city:"Rawalpindi",area:"Raja Bazaar",gives:"bazaar",needs:"haircut",bal:4,trust:5},
+ {id:"p10",name:"Sajid Barber",city:"Rawalpindi",area:"Raja Bazaar",gives:"haircut",needs:"bijli",bal:1,trust:4},
+ {id:"p11",name:"Khalid Electrician",city:"Lahore",area:"Ichhra",gives:"bijli",needs:"plumbing",bal:2,trust:4},
+ {id:"p12",name:"Amina Baji",city:"Lahore",area:"Township",gives:"bachay",needs:"khana",bal:1,trust:5},
+ {id:"p13",name:"Yousuf Bhai",city:"Karachi West",area:"Orangi Town",gives:"cycle",needs:"maths",bal:0,trust:4},
+ {id:"p14",name:"Maryam Teacher",city:"Korangi",area:"Korangi",gives:"maths",needs:"silai",bal:2,trust:5},
+ {id:"p15",name:"Gul Bibi",city:"Peshawar",area:"Tehkal",gives:"silai",needs:"bazaar",bal:1,trust:5},
+ {id:"p16",name:"Nasir Bhai",city:"Faisalabad",area:"Millat Town",gives:"plumbing",needs:"cycle",bal:-1,trust:3},
+ {id:"p17",name:"Mai Bhagi",city:"Tharparkar",area:"Mithi",gives:"silai",needs:"bazaar",bal:2,trust:5},
+ {id:"p18",name:"Allah Bakhsh",city:"Rajanpur",area:"Jampur",gives:"cycle",needs:"khana",bal:1,trust:4},
+ {id:"p19",name:"Shazia Bibi",city:"Layyah",area:"Karor Lal Esan",gives:"khana",needs:"maths",bal:0,trust:5},
+ {id:"p20",name:"Master Rehmat",city:"Chitral Lower",area:"Drosh",gives:"maths",needs:"bijli",bal:3,trust:5},
+ {id:"p21",name:"Bibi Fatima",city:"Hunza",area:"Karimabad",gives:"bachay",needs:"silai",bal:1,trust:5},
+ {id:"p22",name:"Haji Karim",city:"Khuzdar",area:"Wadh",gives:"plumbing",needs:"cycle",bal:-1,trust:4}
+]}
+function seedLedger(){return [
+ {from:"p2",to:"p1",skill:"silai",hours:3,when:"Demo record"},
+ {from:"p4",to:"p1",skill:"maths",hours:1,when:"Demo record"},
+ {from:"p3",to:"p2",skill:"khana",hours:2,when:"Demo record"},
+ {from:"p9",to:"p10",skill:"haircut",hours:1,when:"Demo record"},
+ {from:"p11",to:"p5",skill:"plumbing",hours:2,when:"Demo record"}
+]}
+
+var state={people:seedPeople(),ledger:seedLedger(),pending:[],customSkills:[],meId:null};
+try{
+ var saved=localStorage.getItem("waqtbank_v3");
+ if(saved){
+  var parsed=JSON.parse(saved);
+  if(parsed&&Array.isArray(parsed.people)){
+   state=parsed;
+   if(!Array.isArray(state.customSkills))state.customSkills=[];
+   if(!Array.isArray(state.pending))state.pending=[];
+   if(!Array.isArray(state.ledger))state.ledger=[];
+   state.people.forEach(function(p){p.city=cityNorm(p.city)});
+  }
+ }
+}catch(e){}
+function save(){try{localStorage.setItem("waqtbank_v3",JSON.stringify(state))}catch(e){}}
+function person(id){for(var i=0;i<state.people.length;i++)if(state.people[i].id===id)return state.people[i];return null}
+function initials(n){return String(n||"U").trim().split(/\s+/).map(function(w){return w[0]}).slice(0,2).join("").toUpperCase()}
+function avColor(id){var h=0;for(var i=0;i<id.length;i++)h+=id.charCodeAt(i);return AV_COLORS[h%AV_COLORS.length]}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var toastTimer=null;
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},3600)}
+
+/* ============ NAIVE BAYES CLASSIFIER (ROMAN URDU + URDU SCRIPT + ENGLISH) ============ */
+var BASE_TRAIN={
+ silai:["kapray see do","meri qameez silwani hai","silai karwani hai","darzi chahiye kapron ke liye","suit see sakti hoon","tailor stitching sewing clothes","کپڑے سلوانے ہیں سلائی درزی قمیض سوٹ"],
+ maths:["bachay ko maths parhana hai","maths ki tuition chahiye","hisab samajh nahi aata","algebra geometry parha do","maths tutor teacher help","equation hal karna sikhao","بچے کو ریاضی پڑھانا ہے حساب ٹیوشن"],
+ cycle:["meri cycle kharab hai","cycle theek karwani hai","cycle ka puncture lagwana hai","chain utar gayi brake kharab","bicycle repair repairing bike tyre fix broken","cycle repair chahiye","میری سائیکل خراب ہے پنکچر مرمت ٹائر"],
+ khana:["khana pakana hai","roti salan banana hai","biryani daal chawal banwani hai","khana paka sakti hoon","cooking meals chef dinner food","dawat ke liye khana chahiye","کھانا پکانا ہے روٹی سالن بریانی ناشتہ"],
+ plumbing:["nal leak kar raha hai","pani ka pipe phat gaya","bathroom sink tanki flush kharab","plumber chahiye","leaking tap water pipe plumbing","pani nahi aa raha nal mein","نل لیک کر رہا ہے پانی پائپ پلمبر"],
+ computer:["computer kharab ho gaya","laptop slow windows install","printer internet nahi chal raha","computer seekhna hai","computer laptop tech help software","computer operator madad","کمپیوٹر لیپ ٹاپ خراب ہے انٹرنیٹ مدد"],
+ english:["angrezi seekhni hai","english parha do","english speaking grammar seekhna","angrezi ki tuition chahiye","english tutor teacher practice","bachay ko english parhana hai","انگریزی پڑھانا سیکھنا ہے گرامر ٹیوشن"],
+ haircut:["bal katwane hain","haircut karwana hai","darhi shave banwani hai","nai barber chahiye balon ke liye","haircut trim beard barber salon","bal chotay karne hain","بال کٹوانے ہیں نائی داڑھی ہیئر کٹ"],
+ safai:["ghar ki safai karwani hai","safai wali chahiye","kamray saaf jharoo pocha","kitchen farsh dhona hai","house cleaning maid clean rooms","ghar saaf karna hai","گھر کی صفائی کروانی ہے جھاڑو پوچا کمرے صاف"],
+ bazaar:["bazaar se sabzi lani hai","grocery shopping la do","dukaan se atta cheeni rashan","bazaar ka kaam hai","market groceries milk vegetables","doodh dahi sabzi mandi","بازار سے سبزی راشن آٹا سودا لانا ہے"],
+ bachay:["bachon ki dekh bhal chahiye","bacha sambhalna hai","baby sitter childcare chahiye","chotay bachay ko school se lana","babysitting kids nanny care","bachon ko khilana sambhalna","بچوں کی دیکھ بھال بچہ سنبھالنا"],
+ bijli:["bijli ka kaam hai","pankha bulb switch board kharab","electrician chahiye","taar jal gayi short circuit","electrical wiring fan light repair","meter light nahi aa rahi","بجلی کا کام پنکھا بلب تار الیکٹریشن"],
+ kadhai:["kadhai karwani hai","dupatta par kadhai chahiye","embroidery handwork suit","phool kadhai wala kapra","embroidery stitching needlework","کڑھائی کروانی ہے دوپٹہ سوٹ پر کڑھائی"],
+ mehndi:["mehndi lagwani hai","dulhan bridal mehndi chahiye","mehndi laga sakti hoon","haathon par henna mehndi","eid mehndi design apply","مہندی لگوانی ہے دلہن عید ہاتھوں پر مہندی"],
+ driving:["gaari chalani hai sheher jana hai","driver ride drop chahiye","rickshaw car safar airport","drive car pickup drop ride","gaari mein le jana hai","گاڑی چلانا ڈرائیور سواری سفر کے لیے گاڑی"],
+ mobile:["mobile kharab ho gaya screen toot","mobile theek karwana hai","phone charge battery badalni","smartphone phone repair screen","mobile charging jack masla","موبائل خراب ہے اسکرین بیٹری فون مرمت"],
+ mason:["deewar banwani hai mistri chahiye","kamra cement brick kaam","mistri construction plaster","masonry bricklayer wall build","ghar ki deewar murammat","دیوار بنوانی ہے مستری سیمنٹ تعمیر کا کام"],
+ carpenter:["darwaza theek karwana hai lakri","badhai carpenter chahiye","mez kursi almari banwani hai","woodwork furniture door repair","lakri ka darwaza toot gaya","بڑھئی لکڑی کا کام دروازہ میز کرسی مرمت"],
+ painter:["kamray mein rang karwana hai","deewaron par paint distemper","rang wala painter chahiye","wall painting house paint","ghar ko naya rang karna","کمرے میں رنگ کروانا ہے دیواروں پر پینٹ"],
+ farming:["khet mein kaam hai fasal katni","kheti baari mein madad","beej bona pani lagana","farming harvest crop field","fasal ki katai aur kheti","کھیتی باڑی کھیت میں کام فصل کٹائی بیج"],
+ livestock:["bhains gaaye ki dekh bhal","janwaron ko chara dalna hai","doodh nikalna bakriyan sambhalna","livestock cattle goat buffalo care","maweshion ki dekh bhal","جانوروں بھینس گائے بکریوں کی دیکھ بھال چارہ"],
+ quran:["bachay ko quran parhana hai","quran nazra taleem chahiye","sipara tajweed seekhni hai","quran qari teacher recitation","quran majeed parhna seekhna","قرآن پڑھانا ناظرہ سپارہ تجوید قاری"],
+ form:["form bharna hai samajh nahi","cnic passport nadra form","online apply document application","government form paperwork fill","dakhla form bharwana hai","فارم بھرنا دستاویزات شناختی کارڈ آن لائن اپلائی"],
+ elderly:["buzurg walida ki dekh bhal","dada dadi jee ko sambhalna","buzurgon ki khidmat care","elderly senior citizen caregiver","bimar buzurg ki dekh bhal","بزرگوں والدہ دادا کی دیکھ بھال خدمت"],
+ doctor:["doctor se mashwara chahiye","tabiyat bukhar bemari ilaaj","sehat medical health advice","clinic dawai doctor consultation","bukhar khansi ka mashwara","ڈاکٹر سے مشورہ طبیعت خراب بیماری صحت علاج"],
+ engineer:["engineer se mashwara chahiye","ghar ka naqsha structure","building mazbooti civil engineer","engineering construction plan advice","naqsha aur technical raaye","انجینئر سے مشورہ گھر کا نقشہ عمارت مضبوطی"],
+ lawyer:["qanooni mashwara chahiye wakeel","zameen property case court","legal lawyer advice lawsuit","kanooni masla adalat wakeel","legal notice court guidance","قانونی مشورہ وکیل عدالت زمین کیس"],
+ accountant:["hisab kitab karwana hai tax","dukaan ka khata ledger","accounts tax return filing","bookkeeping accounting finance","fbr tax audit hisab","حساب کتاب ٹیکس کھاتہ اکاؤنٹس دکان"],
+ designer:["poster design karwana hai","logo banner flyer banana","graphic design photoshop canva","social media design card","dukaan ka logo design","گرافک ڈیزائن لوگو پوسٹر بینر بنانا"],
+ video:["video edit karwani hai","youtube tiktok reel video banana","video editing montage cutting","wedding video edit karna","video editor chahiye","ویڈیو ایڈیٹنگ یوٹیوب ویڈیو ایڈٹ بنانا"],
+ science:["science parhana hai bachay ko","chemistry physics biology tuition","science teacher matric fsc","science tutor homework help","physics chemistry samajh nahi","سائنس پڑھانا فزکس کیمسٹری بائیولوجی ٹیوشن"],
+ ielts:["ielts ki tayyari karni hai","css mdcat entry test tayyari","board exam preparation mock","ielts toefl exam prep tutor","imtihan ki tayyari chahiye","امتحان کی تیاری آئی ایل ٹی ایس ٹیسٹ"],
+ translation:["tarjuma karwana hai english urdu","document translate karna hai","translation urdu to english","kaghaz ka tarjuma chahiye","translate letter application","ترجمہ کروانا ہے انگریزی سے اردو دستاویز"]
+};
+var TRAIN={};
+function resetTrain(){
+ TRAIN={};
+ Object.keys(BASE_TRAIN).forEach(function(k){TRAIN[k]=BASE_TRAIN[k].slice()});
+}
+
+/* Held-out unseen test phrases covering ALL 33 built-in skills (Roman Urdu, English, Urdu script) */
+var TEST_SET=[
+ ["meri qameez ka size theek karna hai silai se","silai"],
+ ["suit silwana hai darzi se","silai"],
+ ["بچے کو ریاضی کے سوال سمجھانے ہیں","maths"],
+ ["looking for a maths tutor for algebra","maths"],
+ ["need help repairing my bicycle tyre","cycle"],
+ ["میری سائیکل کا پنکچر لگوانا ہے","cycle"],
+ ["aaj mehmanon ke liye biryani pakani hai","khana"],
+ ["I need a plumber for my leaking tap","plumbing"],
+ ["laptop on nahi ho raha windows issue","computer"],
+ ["mujhe angrezi bolna aur grammar seekhni hai","english"],
+ ["darhi aur bal baray ho gaye katwane hain","haircut"],
+ ["poora ghar aur kamray saaf karwane hain","safai"],
+ ["sabzi aur atta la do bazaar se","bazaar"],
+ ["choti bachi ko kuch dair sambhalna hai","bachay"],
+ ["pankhay aur switch ki taar kharab hai","bijli"],
+ ["dupatte pe phool kadhai karni hai","kadhai"],
+ ["eid ke liye haathon par mehndi lagani hai","mehndi"],
+ ["airport jane ke liye driver aur gaari chahiye","driving"],
+ ["mera phone charge nahi ho raha battery kharab hai","mobile"],
+ ["ghar ki deewar toot gayi mistri chahiye","mason"],
+ ["tooti hui kursi aur lakri ka darwaza theek karo","carpenter"],
+ ["kamray ko naya paint aur rang karwana hai","painter"],
+ ["khet mein fasal katne mein madad chahiye","farming"],
+ ["gaaye aur bakriyon ko chara dalna hai","livestock"],
+ ["bachon ko sipara aur quran nazra parhana hai","quran"],
+ ["nadra cnic aur online dakhla form bharna hai","form"],
+ ["buzurg dada jee ki dekh bhal karni hai","elderly"],
+ ["bukhar hai doctor se sehat ka mashwara chahiye","doctor"],
+ ["ghar ka naqsha banana hai civil engineer chahiye","engineer"],
+ ["court ke property case mein wakeel ka mashwara","lawyer"],
+ ["fbr tax return aur dukaan ka khata samajhna hai","accountant"],
+ ["need graphic design for a shop logo and poster","designer"],
+ ["youtube reel ke liye video edit karwani hai","video"],
+ ["matric ke liye physics aur chemistry tuition","science"],
+ ["ielts aur entry test exam ki tayyari karni hai","ielts"],
+ ["is letter ka english se urdu tarjuma chahiye","translation"]
+];
+
+var STOP={
+ hai:1,hain:1,ka:1,ki:1,ke:1,ko:1,se:1,mein:1,meri:1,mera:1,mujhe:1,main:1,kar:1,karna:1,karni:1,chahiye:1,ho:1,gaya:1,gayi:1,do:1,aur:1,bhi:1,ye:1,wo:1,par:1,pe:1,ne:1,to:1,the:1,for:1,need:1,help:1,my:1,is:1,in:1,on:1,of:1,and:1,or:1,am:1,want:1,please:1,with:1,
+ "ہے":1,"ہیں":1,"کا":1,"کی":1,"کے":1,"کو":1,"سے":1,"میں":1,"میری":1,"میرا":1,"مجھے":1,"میں":1,"کرنا":1,"کرنی":1,"چاہیے":1,"ہو":1,"گیا":1,"گئی":1,"اور":1,"بھی":1,"یہ":1,"وہ":1,"پر":1,"نے":1,"کروانا":1,"کروانی":1
+};
+function normalizeUrdu(t){
+ return String(t||"")
+  .toLowerCase()
+  .replace(/[\u064B-\u065F\u0670]/g,"")
+  .replace(/\u064A/g,"\u06CC")
+  .replace(/\u0643/g,"\u06A9")
+  .replace(/\u0629/g,"\u06C1")
+  .replace(/\u0647/g,"\u06C1");
+}
+function tokenize(t){
+ return normalizeUrdu(t)
+  .replace(/[^a-z0-9\u0600-\u06FF ]/g," ")
+  .split(/\s+/)
+  .filter(function(w){return w.length>1&&!STOP[w]});
+}
+
+var NB={counts:{},totals:{},vocab:{},docs:0,classDocs:{}};
+function trainNB(){
+ NB={counts:{},totals:{},vocab:{},docs:0,classDocs:{}};
+ SKILLS.forEach(function(s){NB.counts[s.id]={};NB.totals[s.id]=0;NB.classDocs[s.id]=0});
+ Object.keys(TRAIN).forEach(function(cls){
+  if(!NB.counts[cls]){NB.counts[cls]={};NB.totals[cls]=0;NB.classDocs[cls]=0}
+  TRAIN[cls].forEach(function(phrase){
+   NB.docs++;NB.classDocs[cls]++;
+   tokenize(phrase).forEach(function(w){
+    NB.vocab[w]=1;
+    NB.counts[cls][w]=(NB.counts[cls][w]||0)+1;
+    NB.totals[cls]++;
+   });
+  });
+ });
+}
+function predictNB(text){
+ var words=tokenize(text),V=Math.max(1,Object.keys(NB.vocab).length),scores=[];
+ SKILLS.forEach(function(s){
+  /* Uniform class prior so smaller/custom classes compete fairly on token evidence */
+  var logp=Math.log(1/SKILLS.length);
+  var tot=NB.totals[s.id]||0;
+  var map=NB.counts[s.id]||{};
+  words.forEach(function(w){
+   var c=map[w]||0;
+   logp+=Math.log((c+1)/(tot+V));
+  });
+  scores.push({id:s.id,logp:logp});
+ });
+ var max=Math.max.apply(null,scores.map(function(x){return x.logp}));
+ var sum=0;scores.forEach(function(x){x.p=Math.exp(x.logp-max);sum+=x.p});
+ scores.forEach(function(x){x.p=x.p/sum});
+ scores.sort(function(a,b){return b.p-a.p});
+ var topWords=words.filter(function(w){return (NB.counts[scores[0].id]&&NB.counts[scores[0].id][w]>0)});
+ return {best:scores[0],second:scores[1]||scores[0],words:words,topWords:topWords};
+}
+function testAccuracy(){
+ var ok=0;TEST_SET.forEach(function(t){if(predictNB(t[0]).best.id===t[1])ok++});
+ return {ok:ok,total:TEST_SET.length,pct:Math.round(ok/TEST_SET.length*100)};
+}
+
+/* Restore persisted custom skills before training NB */
+function hydrateCustomSkills(){
+ SKILLS=BUILTIN_SKILLS.slice();
+ resetTrain();
+ (state.customSkills||[]).forEach(function(cs){
+  if(!SKILLS.some(function(x){return x.id===cs.id})){
+   SKILLS.push(cs);
+   TRAIN[cs.id]=[cs.name,cs.name,cs.name];
+  }
+ });
+ trainNB();
+}
+hydrateCustomSkills();
+
+/* ============ SMART CHAIN MATCHING (GRAPH CYCLE SEARCH + CREDIT MODE) ============ */
+var selGive=null,selNeed=null,currentMatches=[],matchIdx=0,matchForId=null;
+function edgeScore(giver,receiver){
+ var sc=0,reasons=[];
+ if(giver.area===receiver.area&&cityGroup(giver.city)===cityGroup(receiver.city)){
+  sc+=14;reasons.push(LANG==="ur"?"ایک ہی علاقہ ("+giver.area+")":"Same area ("+giver.area+")");
+ }else if(cityGroup(giver.city)===cityGroup(receiver.city)){
+  sc+=6;reasons.push(LANG==="ur"?"ایک ہی شہر ("+cityGroup(giver.city)+")":"Same city ("+cityGroup(giver.city)+")");
+ }else{
+  sc-=10;reasons.push(LANG==="ur"?"مختلف شہر":"Different city");
+ }
+ sc+=giver.trust*2;
+ if(giver.bal<0){sc+=8;reasons.push(LANG==="ur"?"مددگار کو کریڈٹ چاہیے (انصاف)":"Giver needs credits (fairness)")}
+ if(receiver.bal<=-3){sc-=25;reasons.push(LANG==="ur"?"وصول کنندہ کم از کم حد پر ہے":"Receiver at -3 balance floor")}
+ return {score:sc,reasons:reasons};
+}
+function findMatches(me){
+ var others=state.people.filter(function(p){return p.id!==me.id});
+ var results=[];
+ function serves(a,b){return a.gives===b.needs}
+ function mkCycleEx(chain){
+  var ex=[];
+  for(var i=0;i<chain.length;i++){
+   var g=chain[i],r=chain[(i+1)%chain.length];
+   if(g.gives===r.needs)ex.push({from:g.id,to:r.id,skill:g.gives,hours:skill(g.gives).job||1});
+  }
+  return ex;
+ }
+ /* Direct 2-person swaps */
+ others.forEach(function(a){
+  if(serves(me,a)&&serves(a,me))results.push({type:"Direct swap",urType:"براہ راست تبادلہ",chain:[me,a],exchanges:mkCycleEx([me,a])});
+ });
+ /* 3-person chains */
+ others.forEach(function(a){others.forEach(function(b){
+  if(a.id===b.id)return;
+  if(serves(me,a)&&serves(a,b)&&serves(b,me))results.push({type:"3-person chain",urType:"۳ افراد کا دائرہ",chain:[me,a,b],exchanges:mkCycleEx([me,a,b])});
+ })});
+ /* 4-person chains */
+ others.forEach(function(a){others.forEach(function(b){others.forEach(function(c){
+  if(a.id===b.id||b.id===c.id||a.id===c.id)return;
+  if(serves(me,a)&&serves(a,b)&&serves(b,c)&&serves(c,me))results.push({type:"4-person chain",urType:"۴ افراد کا دائرہ",chain:[me,a,b,c],exchanges:mkCycleEx([me,a,b,c])});
+ })})});
+ /* Credit-mode fallback when no closed cycle exists (sorted by edgeScore!) */
+ if(!results.length){
+  var earn=others.filter(function(p){return p.needs===me.gives}).sort(function(a,b){return edgeScore(me,b).score-edgeScore(me,a).score});
+  var spend=others.filter(function(p){return p.gives===me.needs}).sort(function(a,b){return edgeScore(b,me).score-edgeScore(a,me).score});
+  if(earn.length&&spend.length&&earn[0].id!==spend[0].id){
+   results.push({
+    type:"Credit mode (earn + spend)",urType:"کریڈٹ موڈ (کمائیں اور خرچ کریں)",
+    chain:[me,earn[0],spend[0]],creditMode:"both",
+    exchanges:[
+     {from:me.id,to:earn[0].id,skill:me.gives,hours:skill(me.gives).job||1},
+     {from:spend[0].id,to:me.id,skill:spend[0].gives,hours:skill(spend[0].gives).job||1}
+    ]
+   });
+  }else if(spend.length){
+   results.push({
+    type:"Credit mode (spend)",urType:"کریڈٹ موڈ (کریڈٹ خرچ کر کے مدد لیں)",
+    chain:[spend[0],me],creditMode:"spend",
+    exchanges:[{from:spend[0].id,to:me.id,skill:spend[0].gives,hours:skill(spend[0].gives).job||1}]
+   });
+  }else if(earn.length){
+   results.push({
+    type:"Credit mode (earn)",urType:"کریڈٹ موڈ (مدد کر کے کریڈٹ کمائیں)",
+    chain:[me,earn[0]],creditMode:"earn",
+    exchanges:[{from:me.id,to:earn[0].id,skill:me.gives,hours:skill(me.gives).job||1}]
+   });
+  }
+ }
+ results.forEach(function(r){
+  var base=r.creditMode?24:(r.chain.length===2?40:r.chain.length===3?34:30);
+  var total=base,allReasons=[];
+  r.exchanges.forEach(function(l){
+   var g=person(l.from)||r.chain.filter(function(x){return x.id===l.from})[0];
+   var rec=person(l.to)||r.chain.filter(function(x){return x.id===l.to})[0];
+   if(!g||!rec)return;
+   var es=edgeScore(g,rec);total+=es.score;
+   es.reasons.forEach(function(x){if(allReasons.indexOf(x)<0)allReasons.push(x)});
+  });
+  r.score=total;r.reasons=allReasons;
+  r.saved=r.exchanges.reduce(function(s,l){return s+skill(l.skill).rate*l.hours},0);
+ });
+ results.sort(function(a,b){return b.score-a.score});
+ var seen={},uniq=[];
+ results.forEach(function(r){
+  var k=r.exchanges.map(function(l){return l.from+"-"+l.to+":"+l.skill}).join("|");
+  if(!seen[k]){seen[k]=1;uniq.push(r)}
+ });
+ return uniq.slice(0,5);
+}
+function exchangesOf(match){
+ return (match&&Array.isArray(match.exchanges))?match.exchanges.slice():[];
+}
+
+/* ============ RENDERING ============ */
+function stars(n){var s="";for(var i=0;i<5;i++)s+=i<n?"★":"☆";return s}
+function renderHero(){
+ var chain=["p1","p2","p3","p4"].map(person).filter(Boolean);
+ document.getElementById("heroChain").innerHTML=chain.map(function(p,i){
+  var next=chain[(i+1)%chain.length];
+  var sk=skill(p.gives);
+  var givesTxt=LANG==="ur"?(skillLabel(sk)+" دیتے ہیں"):("Gives "+sk.name);
+  var toTxt=LANG==="ur"?(next.name+" کو"):("to "+next.name);
+  return '<div class="chain-row"><div class="avatar" style="background:'+avColor(p.id)+'">'+initials(p.name)+'</div>'+
+  '<div class="who"><b>'+esc(p.name)+'</b><span>'+esc(p.area)+', '+esc(p.city)+'</span></div>'+
+  '<div class="gives"><b>'+esc(givesTxt)+'</b><span>'+esc(toTxt)+'</span></div></div>';
+ }).join("");
+ var areas={},hours=0,saved=0;
+ state.people.forEach(function(p){areas[p.city+"|"+p.area]=1});
+ state.ledger.forEach(function(l){hours+=l.hours;saved+=skill(l.skill).rate*l.hours});
+ document.getElementById("stMembers").textContent=state.people.length;
+ document.getElementById("stAreas").textContent=Object.keys(areas).length;
+ document.getElementById("stHours").textContent=hours;
+ document.getElementById("stSaved").textContent="Rs "+saved.toLocaleString();
+}
+function skillPic(s,big){
+ var src=skillImgSrc(s);
+ if(big)return '<img class="photo" src="'+esc(src)+'" alt="'+esc(skillLabel(s))+'" loading="lazy">';
+ return '<img class="pic-sm" src="'+esc(src)+'" alt="">';
+}
+function skillGridHTML(kind){
+ return SKILLS.map(function(s){
+  return '<button type="button" class="skill" data-kind="'+kind+'" data-id="'+esc(s.id)+'" onclick="pickSkill(\''+kind+'\',\''+esc(s.id)+'\')" aria-label="'+esc(skillLabel(s))+'">'+
+  skillPic(s,true)+'<b>'+esc(skillLabel(s))+'</b><span class="ur-name">'+esc(fmtHours(s.job||1))+'</span></button>';
+ }).join("");
+}
+function expandGrid(kind){
+ var gid=kind==="give"?"giveGrid":"needGrid";
+ var bid=kind==="give"?"moreGiveBtn":"moreNeedBtn";
+ var g=document.getElementById(gid),b=document.getElementById(bid);
+ if(g)g.classList.add("show-all");
+ if(b)b.style.display="none";
+}
+function ensureSkillVisible(kind,id){
+ var idx=SKILLS.findIndex(function(s){return s.id===id});
+ if(idx>=12)expandGrid(kind);
+}
+function pickSkill(kind,id,silent){
+ if(kind==="give")selGive=id;else selNeed=id;
+ ensureSkillVisible(kind,id);
+ document.querySelectorAll('.skill[data-kind="'+kind+'"]').forEach(function(el){
+  el.classList.toggle("sel",el.getAttribute("data-id")===id);
+ });
+ if(!silent&&!autoDemoOn)speakUrdu(skill(id).ur,id);
+}
+function fillCities(){
+ var ruralOpts=RURAL_PRIORITY.map(function(r){return '<option value="'+esc(r.val)+'">'+esc(r.label)+'</option>'}).join("");
+ var provOpts=Object.keys(PROVINCES).map(function(prov){
+  return '<optgroup label="'+esc(prov)+'">'+PROVINCES[prov].map(function(d){return '<option value="'+esc(d)+'">'+esc(d)+'</option>'}).join("")+'</optgroup>';
+ }).join("");
+ var cs=document.getElementById("citySel");
+ var prevCity=cs.value||"Islamabad";
+ cs.innerHTML='<optgroup label="'+(LANG==="ur"?"دیہی اضلاع (ترجیحی)":"Rural Districts (priority)")+'">'+ruralOpts+'</optgroup>'+provOpts+'<option value="Other City">'+(LANG==="ur"?"دوسرا شہر":"Other City")+'</option>';
+ cs.value=prevCity;
+ if(!cs.value)cs.value="Islamabad";
+
+ var fc=document.getElementById("fCity");
+ var prevFC=fc.value||"";
+ fc.innerHTML='<option value="">'+(LANG==="ur"?"پاکستان کے تمام اضلاع":"All Districts of Pakistan")+'</option><optgroup label="'+(LANG==="ur"?"دیہی اضلاع":"Rural Districts")+'">'+ruralOpts+'</optgroup>'+provOpts;
+ fc.value=prevFC;
+
+ var fs=document.getElementById("fSkill");
+ var prevFS=fs.value||"";
+ fs.innerHTML='<option value="">'+(LANG==="ur"?"تمام ہنر":"All Skills")+'</option>'+SKILLS.map(function(s){return '<option value="'+esc(s.id)+'">'+esc(skillLabel(s))+'</option>'}).join("");
+ fs.value=prevFS;
+
+ fillAreas();fillFilterAreas();
+}
+function fillAreas(){
+ var city=document.getElementById("citySel").value;
+ var list=AREAS[cityNorm(city)]||[];
+ if(city==="Islamabad")list=ISLAMABAD_SECTORS;
+ if(!list.length)list=["Main Town","Old Town","New Town","City Centre","Cantonment","University Road"];
+ var as=document.getElementById("areaSel");
+ as.innerHTML=list.map(function(a){return '<option value="'+esc(a)+'">'+esc(a)+'</option>'}).join("")+'<option value="__custom">'+(LANG==="ur"?"میرا علاقہ فہرست میں نہیں...":"My area is not listed...")+'</option>';
+ toggleCustomArea();
+}
+function toggleCustomArea(){
+ var v=document.getElementById("areaSel").value;
+ document.getElementById("customAreaWrap").style.display=(v==="__custom"||document.getElementById("citySel").value==="Other City")?"block":"none";
+}
+function fillFilterAreas(){
+ var city=document.getElementById("fCity").value;
+ var list=city?(AREAS[cityNorm(city)]||[]):[];
+ if(!city){var seen={};state.people.forEach(function(p){seen[p.area]=1});list=Object.keys(seen)}
+ document.getElementById("fArea").innerHTML='<option value="">'+(LANG==="ur"?"تمام علاقے":"All Areas")+'</option>'+list.map(function(a){return '<option value="'+esc(a)+'">'+esc(a)+'</option>'}).join("");
+}
+function renderPeople(){
+ var q=(document.getElementById("fSearch").value||"").toLowerCase();
+ var city=document.getElementById("fCity").value,area=document.getElementById("fArea").value,sk=document.getElementById("fSkill").value;
+ var list=state.people.filter(function(p){
+  if(city&&cityNorm(p.city)!==cityNorm(city))return false;
+  if(area&&p.area!==area)return false;
+  if(sk&&p.gives!==sk&&p.needs!==sk)return false;
+  var sg=skill(p.gives),sn=skill(p.needs);
+  if(q&&(p.name+" "+sg.name+" "+sg.urScript+" "+sn.name+" "+sn.urScript+" "+p.area+" "+p.city).toLowerCase().indexOf(q)<0)return false;
+  return true;
+ });
+ var ur=LANG==="ur";
+ document.getElementById("peopleGrid").innerHTML=list.length?list.map(function(p){
+  var sg=skill(p.gives),sn=skill(p.needs);
+  return '<div class="person"><img class="banner" src="'+esc(skillImgSrc(sg))+'" alt="" loading="lazy"><div class="person-inner"><div class="person-top"><div class="avatar" style="background:'+avColor(p.id)+'">'+initials(p.name)+'</div>'+
+  '<div><b>'+esc(p.name)+(p.id===state.meId?' <span class="tag teal">'+(ur?"آپ":"You")+'</span>':'')+'</b><span>'+esc(p.area)+', '+esc(p.city)+'</span><br><span class="stars">'+stars(p.trust)+'</span></div>'+
+  '<div class="bal-badge"><b>'+p.bal+'</b><span>'+(ur?"کریڈٹ":"Credits")+'</span></div></div>'+
+  '<div class="trade"><div class="give"><small>'+(ur?"دے سکتے ہیں":"Can Give")+'</small>'+skillPic(sg,false)+'<b>'+esc(skillLabel(sg))+'</b></div>'+
+  '<div class="need"><small>'+(ur?"چاہیے":"Needs")+'</small>'+skillPic(sn,false)+'<b>'+esc(skillLabel(sn))+'</b></div></div>'+
+  '<div class="person-foot"><span class="area-pill">'+esc(p.area)+'</span>'+(isRuralCity(p.city)?'<span class="rural-tag">'+(ur?"دیہی":"Rural")+'</span>':'')+
+  '<button class="btn small navy" type="button" onclick="matchFor(\''+esc(p.id)+'\')">'+(ur?"میچ تلاش کریں":"Find Match")+'</button></div></div></div>';
+ }).join(""):'<div class="empty" style="grid-column:1/-1">'+(ur?"ابھی اس فلٹر میں کوئی رکن نہیں۔ اوپر اپنا کارڈ بنا کر پہلے رکن بنیں۔":"No members match these filters yet. Be the first in this area — create your card above.")+'</div>';
+}
+
+function renderPortal(){
+ var ur=LANG==="ur";
+ var sel=document.getElementById("portalMember");
+ var cur=sel.value||state.meId||"p1";
+ sel.innerHTML=state.people.map(function(p){return '<option value="'+esc(p.id)+'">'+esc(p.name)+' — '+esc(p.area)+', '+esc(p.city)+'</option>'}).join("");
+ if(person(cur))sel.value=cur;
+ var me=person(sel.value)||state.people[0];
+ document.getElementById("portalBalance").innerHTML=me.bal+' <small>'+(ur?"وقت کریڈٹ":"Waqt Credits")+'</small>';
+ var pct=Math.max(0,Math.min(100,(me.bal+3)/8*100));
+ document.getElementById("balFill").style.width=pct+"%";
+ var hint;
+ if(me.bal<=-3)hint=ur?"کم از کم حد پر — کمانے کے لیے مدد کریں":"At -3 floor — give help to earn";
+ else if(me.bal<0)hint=ur?("بیلنس "+me.bal+" — مزید "+(me.bal+3)+" کریڈٹ کی گنجائش"):("Balance "+me.bal+" — up to "+(me.bal+3)+" more before -3 floor");
+ else if(me.bal===0)hint=ur?"مدد کر کے کمائیں یا ۳ کریڈٹ تک لیں":"Give help to earn, or borrow up to 3";
+ else hint=ur?("آپ "+me.bal+" کریڈٹ خرچ کر سکتے ہیں"):("Can spend "+me.bal+" credit"+(me.bal>1?"s":"")+" (+3 buffer)");
+ document.getElementById("balHint").textContent=hint;
+ var sg=skill(me.gives),sn=skill(me.needs);
+ document.getElementById("portalMeta").textContent=ur
+  ?(me.name+" · "+me.area+"، "+me.city+" · دیتے ہیں: "+skillLabel(sg)+" · چاہیے: "+skillLabel(sn))
+  :(me.name+" · "+me.area+", "+me.city+" · Gives "+skillLabel(sg)+" · Needs "+skillLabel(sn));
+
+ var rows=state.ledger.filter(function(l){return l.from===me.id||l.to===me.id});
+ document.getElementById("historyWrap").innerHTML=rows.length?
+  '<table><tr><th>'+(ur?"تبادلہ":"Exchange")+'</th><th>'+(ur?"ہنر":"Skill")+'</th><th>'+(ur?"کریڈٹ":"Credits")+'</th><th>'+(ur?"وقت":"When")+'</th></tr>'+rows.slice().reverse().map(function(l){
+   var earned=l.from===me.id;
+   var other=person(earned?l.to:l.from);
+   var label=ur?(earned?"مدد دی: ":"مدد لی: "):(earned?"Gave help to ":"Received help from ");
+   return '<tr><td>'+label+'<b>'+esc(other?other.name:(ur?"رکن":"Member"))+'</b></td><td>'+esc(skillLabel(skill(l.skill)))+'</td><td class="'+(earned?"pos":"neg")+'">'+(earned?"+":"-")+l.hours+'</td><td>'+esc(l.when)+'</td></tr>';
+  }).join("")+'</table>'
+  :'<div class="empty">'+(ur?"اس اکاؤنٹ میں ابھی کوئی لین دین نہیں۔ تبادلہ مکمل کریں تو یہاں نظر آئے گا۔":"No transactions yet for this account. Complete an exchange to see it here.")+'</div>';
+
+ var lb=state.people.slice().sort(function(a,b){return b.bal-a.bal}).slice(0,5);
+ document.getElementById("leaderboard").innerHTML=lb.map(function(p,i){
+  return '<div class="lb-row"><span class="lb-rank">'+(i+1)+'</span><div class="avatar" style="background:'+avColor(p.id)+';width:36px;height:36px;font-size:.8rem">'+initials(p.name)+'</div>'+
+  '<div><b style="color:var(--navy)">'+esc(p.name)+'</b><br><span style="font-size:.8rem;color:var(--muted)">'+esc(p.area)+', '+esc(p.city)+'</span></div>'+
+  '<b style="margin-inline-start:auto;color:var(--teal2)">'+p.bal+' '+(ur?"کریڈٹ":"credits")+'</b></div>';
+ }).join("");
+
+ var circ={};
+ state.ledger.forEach(function(l){var p=person(l.from);if(!p)return;var k=p.area+", "+p.city;circ[k]=(circ[k]||0)+l.hours});
+ state.people.forEach(function(p){var k=p.area+", "+p.city;if(!(k in circ))circ[k]=0});
+ var entries=Object.keys(circ).map(function(k){return [k,circ[k]]}).sort(function(a,b){return b[1]-a[1]});
+ var maxH=Math.max.apply(null,entries.map(function(e){return e[1]}).concat([1]));
+ document.getElementById("areaCirculation").innerHTML=entries.map(function(e){
+  return '<div class="area-bar"><span>'+esc(e[0])+'</span><div class="area-track"><div class="area-fill" style="width:'+Math.round(e[1]/maxH*100)+'%"></div></div><b>'+e[1]+' '+(ur?"گھنٹے":"hrs")+'</b></div>';
+ }).join("");
+ renderPending();
+}
+function renderPending(){
+ var ur=LANG==="ur";
+ var el=document.getElementById("pendingList");
+ if(!state.pending.length){
+  el.innerHTML='<div class="empty">'+(ur?"ابھی کوئی زیر التوا تبادلہ نہیں۔ میچ قبول کریں تو یہاں نظر آئے گا۔":"No pending exchanges. Accept a match and it will appear here for confirmation.")+'</div>';
+  return;
+ }
+ el.innerHTML=state.pending.map(function(px,i){
+  var lines=px.exchanges.map(function(l){
+   var f=person(l.from),t=person(l.to),sk=skill(l.skill);
+   var txt=ur
+    ?(esc(f?f.name:"?")+" نے "+esc(t?t.name:"?")+" کو <b>"+esc(skillLabel(sk))+"</b> دی")
+    :(esc(f?f.name:"?")+" gives <b>"+esc(skillLabel(sk))+"</b> to "+esc(t?t.name:"?"));
+   return '<div class="score-line"><span>'+txt+'</span><b>'+l.hours+' '+(ur?"کریڈٹ":("credit"+(l.hours>1?"s":"")))+'</b></div>';
+  }).join("");
+  return '<div class="pending-item"><b style="color:var(--navy)">'+esc(ur?(px.urType||px.type):px.type)+'</b> <span class="tag">'+(ur?"فرضی تصدیق":"Simulated confirmation")+'</span>'+lines+
+  '<div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="btn small teal" type="button" onclick="confirmPending('+i+')">'+(ur?"کام مکمل — تصدیق کریں اور کریڈٹ منتقل کریں":"Work Done — Confirm &amp; Move Credits")+'</button>'+
+  '<button class="btn small ghost" type="button" onclick="cancelPending('+i+')">'+(ur?"منسوخ کریں":"Cancel Exchange")+'</button></div></div>';
+ }).join("");
+}
+function updateMetrics(){
+ var acc=testAccuracy();
+ var ur=LANG==="ur";
+ document.getElementById("mTrain").textContent=NB.docs+(ur?" تربیتی جملے":" labelled phrases");
+ document.getElementById("mClasses").textContent=SKILLS.length+(ur?" ہنر":" skills");
+ document.getElementById("mAcc").textContent=acc.pct+"% ("+acc.ok+"/"+acc.total+(ur?" ٹیسٹ جملے)":" held-out phrases)");
+}
+function renderAll(){
+ renderHero();renderPeople();renderPortal();updateMetrics();
+ if(matchForId&&document.getElementById("matchSection").style.display==="block")showMatch();
+}
+
+/* ============ ACTIONS ============ */
+function joinAndMatch(){
+ var ur=LANG==="ur";
+ if(!selGive||!selNeed){toast(ur?"پہلے ایک ہنر (دے سکتے ہیں) اور ایک ضرورت (چاہیے) منتخب کریں۔":"Please select one skill you can give and one you need.");return}
+ if(selGive===selNeed){toast(ur?"دینے اور لینے والا ہنر مختلف ہونا چاہیے۔":"Your give and need skills should be different.");return}
+ var nick=document.getElementById("nick").value.trim();
+ var city=document.getElementById("citySel").value;
+ var area=document.getElementById("areaSel").value;
+ if(area==="__custom"||city==="Other City"){
+  area=document.getElementById("customArea").value.trim();
+  if(!area){toast(ur?"براہ کرم اپنے علاقے کا نام لکھیں۔":"Please write your area name.");return}
+  if(city==="Other City")city="Pakistan";
+ }
+ var me={id:"me"+Date.now(),name:nick||(ur?"نیا رکن":"New Member"),city:cityNorm(city),area:area,gives:selGive,needs:selNeed,bal:3,trust:4};
+ state.people=state.people.filter(function(p){return p.id!==state.meId});
+ state.people.unshift(me);state.meId=me.id;save();
+ toast(ur?("ہنر بدلو میں خوش آمدید، "+me.name+"! "+area+" میں آپ کے لوگ ڈھونڈے جا رہے ہیں..."):("Welcome to Hunar Badlo, "+me.name+". Finding your match in "+area+"..."));
+ renderAll();matchFor(me.id);
+}
+function matchFor(id){
+ var me=person(id);if(!me)return;
+ matchForId=id;currentMatches=findMatches(me);matchIdx=0;
+ showMatch();
+ document.getElementById("matchSection").scrollIntoView({behavior:"smooth"});
+}
+function showAlt(){
+ if(matchIdx<currentMatches.length-1){matchIdx++;showMatch()}
+ else toast(LANG==="ur"?"ابھی مزید میچ موجود نہیں۔ اپنے علاقے کے مزید پڑوسیوں کو شامل کریں۔":"No more matches right now. More members in your area will create more chains.");
+}
+function showMatch(){
+ var ur=LANG==="ur";
+ var sec=document.getElementById("matchSection");sec.style.display="block";
+ var me=person(matchForId);if(!me)return;
+ if(!currentMatches.length){
+  document.getElementById("matchTitle").textContent=(ur?"ابھی کوئی میچ نہیں ملا: ":"No match yet for ")+me.name;
+  document.getElementById("matchSub").textContent=ur
+   ?("ابھی نیٹ ورک میں اس تبادلے کے لیے کوئی پڑوسی موجود نہیں۔ اپنے علاقے "+me.area+" سے دو پڑوسیوں کو شامل کریں تو دائرہ بن جائے گا۔")
+   :("Nobody in the network currently completes this exchange yet. Invite two neighbours from "+me.area+" and a chain will appear.");
+  document.getElementById("matchBody").innerHTML='<div class="empty">'+(ur?"مشورہ: کوئی اور ہنر آزمائیں یا نیچے برادری بورڈ دیکھیں۔":"Tip: try a different need skill, or check the Community Board for your area.")+'</div>';
+  document.getElementById("acceptBtn").style.display="none";
+  document.getElementById("altBtn").style.display="none";
+  document.getElementById("parchiBtn").style.display="none";
+  return;
+ }
+ var m=currentMatches[matchIdx];
+ document.getElementById("acceptBtn").style.display="";
+ document.getElementById("parchiBtn").style.display="";
+ document.getElementById("altBtn").style.display=currentMatches.length>1?"":"none";
+ document.getElementById("matchTitle").textContent=ur
+  ?((m.urType||m.type)+" مل گیا — "+me.name)
+  :(m.type+" found for "+me.name);
+ document.getElementById("matchSub").textContent=ur
+  ?("میچ "+(matchIdx+1)+" از "+currentMatches.length+" · اسکور "+m.score+" · تخمینی بچت Rs "+m.saved.toLocaleString()+" (نمونہ نرخ) · خرچ: Rs 0")
+  :("Match "+(matchIdx+1)+" of "+currentMatches.length+" · Smart matching score "+m.score+" · Estimated value Rs "+m.saved.toLocaleString()+" (sample rates) · Money spent: Rs 0");
+
+ var ex=exchangesOf(m);
+ var nodesHtml="";
+ if(m.creditMode==="both"){
+  /* Render two clear separate credit-mode legs */
+  nodesHtml=ex.map(function(l,idx){
+   var g=person(l.from)||me,rec=person(l.to)||me,sk=skill(l.skill);
+   var legTitle=idx===0?(ur?"مرحلہ ۱: کمائیں":"Leg 1: Earn credits"):(ur?"مرحلہ ۲: خرچ کریں":"Leg 2: Spend credits");
+   return '<div class="mnode"><div style="font-size:.75rem;font-weight:800;color:var(--teal);margin-bottom:6px">'+legTitle+'</div>'+
+    '<img class="photo" src="'+esc(skillImgSrc(sk))+'" alt=""><div class="avatar" style="background:'+avColor(g.id)+'">'+initials(g.name)+'</div>'+
+    '<b>'+esc(g.name)+' → '+esc(rec.name)+'</b><span>'+esc(g.area)+', '+esc(g.city)+'</span>'+
+    '<div class="svc">'+esc(skillLabel(sk))+' ('+l.hours+' '+(ur?"کریڈٹ":"cr")+')</div></div>';
+  }).join('<div class="marrow">+</div>');
+ }else{
+  nodesHtml=m.chain.map(function(p,i){
+   var out=ex.filter(function(l){return l.from===p.id})[0];
+   var isCreditPayer=!out;
+   var sk=out?skill(out.skill):skill(p.gives);
+   var rec=out?(person(out.to)||m.chain[(i+1)%m.chain.length]):null;
+   var svc=isCreditPayer
+    ?(ur?"وقت کریڈٹ سے ادائیگی":"Pays in Waqt Credits")
+    :(ur?(skillLabel(sk)+" ("+out.hours+" کریڈٹ) — "+rec.name+" کو"):(sk.name+" ("+out.hours+" cr) for "+rec.name));
+   return '<div class="mnode"><img class="photo" src="'+esc(skillImgSrc(sk))+'" alt=""><div class="avatar" style="background:'+avColor(p.id)+'">'+initials(p.name)+'</div><b>'+esc(p.name)+'</b><span>'+esc(p.area)+', '+esc(p.city)+'</span><span class="stars">'+stars(p.trust)+'</span><div class="svc'+(isCreditPayer?' credit-pay':'')+'">'+esc(svc)+'</div><span style="margin-top:6px">'+(ur?"بیلنس: ":"Balance: ")+p.bal+' '+(ur?"کریڈٹ":"credits")+'</span></div>';
+  }).join('<div class="marrow">'+(ur?"&#8592;":"&#8594;")+'</div>');
+ }
+
+ var why=m.reasons.map(function(r){return '<div class="score-line"><span>'+esc(r)+'</span><b>'+(ur?"شامل":"counted")+'</b></div>'}).join("");
+ var breakdown=ex.map(function(l){
+  var f=person(l.from),t=person(l.to),sk=skill(l.skill);
+  var desc=ur?(esc(f?f.name:"?")+" ← "+esc(t?t.name:"?")+" ("+esc(skillLabel(sk))+")"):(esc(f?f.name:"?")+" → "+esc(t?t.name:"?")+" ("+esc(skillLabel(sk))+")");
+  return '<div class="score-line"><span>'+desc+'</span><b>'+l.hours+' '+(ur?(l.hours===1?"گھنٹہ = ۱ کریڈٹ":"گھنٹے = "+l.hours+" کریڈٹ"):(l.hours===1?"hr = 1 credit":"hrs = "+l.hours+" credits"))+'</b></div>';
+ }).join("");
+
+ document.getElementById("matchBody").innerHTML='<div class="match-chain">'+nodesHtml+'</div>'+
+  '<h3 style="color:var(--navy);margin:14px 0 6px">'+(ur?"یہ میچ کیوں چنا گیا؟":"Why this match?")+'</h3>'+why+
+  '<h3 style="color:var(--navy);margin:14px 0 6px">'+(ur?"وقت اور کریڈٹ کی تفصیل":"Time & credit breakdown")+'</h3>'+breakdown+
+  '<div class="score-line"><span>'+(ur?"طریقہ کار":"How it was found")+'</span><b>'+(ur?"علاقے، اعتماد اور انصاف کی بنیاد پر گراف سرچ الگورتھم":"Graph search over give/need edges, scored by area, trust, fairness")+'</b></div>';
+}
+
+function exchangeSignature(ex){
+ return ex.map(function(l){return l.from+">"+l.to+":"+l.skill+":"+l.hours}).sort().join("|");
+}
+function checkFloorViolations(newEx){
+ var deltas={};
+ state.pending.forEach(function(px){
+  px.exchanges.forEach(function(l){
+   deltas[l.from]=(deltas[l.from]||0)+l.hours;
+   deltas[l.to]=(deltas[l.to]||0)-l.hours;
+  });
+ });
+ newEx.forEach(function(l){
+  deltas[l.from]=(deltas[l.from]||0)+l.hours;
+  deltas[l.to]=(deltas[l.to]||0)-l.hours;
+ });
+ var ids=Object.keys(deltas);
+ for(var i=0;i<ids.length;i++){
+  var p=person(ids[i]);
+  if(p&&(p.bal+deltas[ids[i]]<-3))return p;
+ }
+ return null;
+}
+function acceptMatch(){
+ var ur=LANG==="ur";
+ var m=currentMatches[matchIdx];if(!m)return;
+ var ex=exchangesOf(m);
+ if(!ex.length){toast(ur?"اس میچ میں کوئی درست تبادلہ موجود نہیں۔":"No valid exchange in this match.");return}
+ var sig=exchangeSignature(ex);
+ if(state.pending.some(function(px){return exchangeSignature(px.exchanges)===sig})){
+  toast(ur?"یہ تبادلہ پہلے ہی زیر التوا فہرست میں موجود ہے۔":"This exchange is already pending in the Credits Portal.");
+  document.getElementById("portal").scrollIntoView({behavior:"smooth"});
+  return;
+ }
+ var violator=checkFloorViolations(ex);
+ if(violator){
+  toast(ur?(violator.name+" کم از کم -3 بیلنس حد پر پہنچ جائیں گے۔ پہلے انہیں مدد کر کے کریڈٹ کمانے ہوں گے۔"):(violator.name+" would fall below the -3 balance floor (including pending exchanges) and must earn credits first."));
+  return;
+ }
+ state.pending.push({type:m.type,urType:m.urType||m.type,exchanges:ex,when:new Date().toLocaleString()});
+ save();renderAll();
+ toast(ur?"تبادلہ قبول ہو گیا! کریڈٹ پورٹل میں تصدیق کے بعد کریڈٹ منتقل ہوں گے۔":"Exchange accepted! Pending in Credits Portal — credits move after work is confirmed.");
+ document.getElementById("portal").scrollIntoView({behavior:"smooth"});
+}
+function confirmPending(i){
+ var ur=LANG==="ur";
+ var px=state.pending[i];if(!px)return;
+ /* Re-check -3 balance floor at confirmation time */
+ var net={};
+ px.exchanges.forEach(function(l){
+  net[l.from]=(net[l.from]||0)+l.hours;
+  net[l.to]=(net[l.to]||0)-l.hours;
+ });
+ var ids=Object.keys(net);
+ for(var k=0;k<ids.length;k++){
+  var p=person(ids[k]);
+  if(p&&(p.bal+net[ids[k]]<-3)){
+   toast(ur?(p.name+" کا بیلنس -3 حد سے نیچے جا رہا ہے۔ تصدیق روک دی گئی۔"):("Cannot confirm: "+p.name+" would drop below the -3 credit floor."));
+   return;
+  }
+ }
+ px.exchanges.forEach(function(l){
+  var f=person(l.from),t=person(l.to);
+  if(f)f.bal+=l.hours;
+  if(t)t.bal-=l.hours;
+  state.ledger.push({from:l.from,to:l.to,skill:l.skill,hours:l.hours,when:new Date().toLocaleDateString()});
+ });
+ state.pending.splice(i,1);save();renderAll();
+ toast(ur?"تصدیق ہو گئی! وقت کریڈٹ پورٹل میں منتقل ہو گئے۔ مبارک ہو!":"Confirmed! Waqt Credits have moved in the portal ledger. Mubarak ho!");
+ if(!autoDemoOn)speakUrdu("Mubarak ho! Kaam mukammal ho gaya hai aur Waqt Credits mil gaye hain.");
+}
+function cancelPending(i){
+ state.pending.splice(i,1);save();renderAll();
+ toast(LANG==="ur"?"تبادلہ منسوخ ہو گیا۔ کوئی کریڈٹ منتقل نہیں ہوا۔":"Exchange cancelled. No credits moved.");
+}
+function resetDemo(){
+ state={people:seedPeople(),ledger:seedLedger(),pending:[],customSkills:[],meId:null};
+ hydrateCustomSkills();
+ save();
+ rebuildSkillGrids();
+ fillCities();
+ renderAll();
+ pickSkill("give","silai",true);pickSkill("need","maths",true);
+ document.getElementById("matchSection").style.display="none";
+ toast(LANG==="ur"?"ڈیمو ڈیٹا دوبارہ شروع کر دیا گیا۔":"Demo data reset to sample members.");
+}
+function downloadParchi(){
+ var m=currentMatches[matchIdx];
+ if(!m){toast(LANG==="ur"?"پہلے میچ تلاش کریں، پھر وقت پرچی ڈاؤن لوڈ کریں۔":"Find a match first, then download its Waqt Parchi.");return}
+ var ex=exchangesOf(m);
+ if(!ex.length){toast("No exchange lines to print.");return}
+ var c=document.createElement("canvas");c.width=940;c.height=Math.max(540,320+ex.length*48);
+ var x=c.getContext("2d");
+ x.fillStyle="#031d40";x.fillRect(0,0,c.width,c.height);
+ x.fillStyle="#ffffff";x.fillRect(26,26,c.width-52,c.height-52);
+ x.fillStyle="#ffd30f";x.fillRect(26,26,c.width-52,12);
+ x.fillStyle="#031d40";x.font="bold 38px Arial, sans-serif";x.fillText("HUNAR BADLO",54,96);
+ x.fillStyle="#0a7dbe";x.font="bold 19px Arial, sans-serif";x.fillText("HAR HUNAR QEEMATI HOTA HAI  |  "+m.type.toUpperCase(),54,128);
+ x.fillStyle="#526477";x.font="16px Arial, sans-serif";x.fillText("Date: "+new Date().toLocaleDateString()+"   |   Estimated Market Value Saved: Rs "+m.saved.toLocaleString()+"   |   Cash Spent: Rs 0",54,158);
+ x.strokeStyle="#dde6f0";x.beginPath();x.moveTo(54,176);x.lineTo(c.width-54,176);x.stroke();
+ x.fillStyle="#16283c";x.font="20px Arial, sans-serif";
+ var y=218;
+ ex.forEach(function(l,idx){
+  var f=person(l.from),t=person(l.to),sk=skill(l.skill);
+  var line=(idx+1)+". "+(f?f.name:"?")+"  ->  "+(t?t.name:"?")+"  :  "+sk.name+"  ("+l.hours+(l.hours===1?" hr = 1 credit":" hrs = "+l.hours+" credits")+")";
+  x.fillText(line,54,y,c.width-108);
+  y+=44;
+ });
+ x.strokeStyle="#dde6f0";x.beginPath();x.moveTo(54,y);x.lineTo(c.width-54,y);x.stroke();
+ x.fillStyle="#065f46";x.font="bold 19px Arial, sans-serif";
+ x.fillText("Fair Rule: Credits follow actual time given   |   Money Paid: Rs 0",54,y+38);
+ x.fillStyle="#526477";x.font="16px Arial, sans-serif";
+ x.fillText("Demo Waqt Parchi — sample members & simulated confirmation.",54,y+70);
+ var a=document.createElement("a");
+ a.download="waqt-parchi.png";a.href=c.toDataURL("image/png");a.click();
+ toast(LANG==="ur"?"وقت پرچی PNG تصویر کے طور پر ڈاؤن لوڈ ہو گئی۔":"Waqt Parchi downloaded as PNG.");
+}
+
+/* ============ HELPER UI + VOICE ============ */
+function tryPhrase(el){document.getElementById("aiText").value=el.textContent;runAI()}
+function runAI(silent){
+ var ur=LANG==="ur";
+ var text=document.getElementById("aiText").value.trim();
+ var mode=document.getElementById("aiMode").value;
+ var box=document.getElementById("aiResult");
+ if(!text){toast(ur?"پہلے اپنا جملہ لکھیں — مثلاً: میری سائیکل خراب ہے":"Type a sentence first — e.g. meri cycle kharab hai");return}
+ var r=predictNB(text);
+ var best=skill(r.best.id),second=skill(r.second.id);
+ var conf=Math.round(r.best.p*100);
+ var secConf=Math.round(r.second.p*100);
+ box.style.display="block";
+ var heading=ur?("سمجھ گیا — "+skillLabel(best)):("Samajh gaya — "+best.name);
+ var meta=ur
+  ?("اعتماد "+conf+"% · دوسرا اندازہ: "+skillLabel(second)+" ("+secConf+"%)"+(r.topWords.length?" · اہم الفاظ: <b style='color:#fff'>"+esc(r.topWords.join("، "))+"</b>":""))
+  :("Confidence "+conf+"% · Second guess: "+second.name+" ("+secConf+"%)"+(r.topWords.length?" · Key words: <b style='color:#fff'>"+esc(r.topWords.join(", "))+"</b>":""));
+ var btnTxt=ur?(mode==="need"?"اسے میری ضرورت بنائیں":"اسے میرا ہنر بنائیں"):("Use this as my "+(mode==="need"?"need":"skill"));
+ box.innerHTML='<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><b style="font-size:1.1rem">'+esc(heading)+'</b><span class="tag">'+(ur?"آپ کا مددگار":"Helper")+'</span></div>'+
+ '<div class="conf-bar"><div class="conf-fill" style="width:'+conf+'%"></div></div>'+
+ '<div style="font-size:.9rem;color:#dce9f7">'+meta+'</div>'+
+ '<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn amber small" type="button" onclick="applyAI(\''+mode+'\',\''+esc(best.id)+'\')">'+esc(btnTxt)+'</button></div>';
+ if(!silent&&!autoDemoOn)speakUrdu("Samajh gaya. "+best.ur,best.id);
+}
+function applyAI(mode,id,silent){
+ ensureSkillVisible(mode,id);
+ pickSkill(mode,id,silent);
+ toast(LANG==="ur"?(skillLabel(skill(id))+" آپ کے کارڈ پر منتخب ہو گیا۔"):(skill(id).name+" selected on your card below."));
+ document.getElementById("join").scrollIntoView({behavior:"smooth"});
+}
+
+var currentAudio=null;
+function playAudioFile(src,onend,fallbackText,fallbackLang){
+ var done=false;
+ function finish(){if(done)return;done=true;if(onend)onend()}
+ try{
+  if(currentAudio){currentAudio.pause();currentAudio=null}
+  try{speechSynthesis.cancel()}catch(e){}
+  currentAudio=new Audio(src);
+  currentAudio.onended=function(){currentAudio=null;finish()};
+  currentAudio.onerror=function(){
+   currentAudio=null;
+   if(fallbackText)speakText(fallbackText,fallbackLang||LANG,finish);
+   else finish();
+  };
+  var pr=currentAudio.play();
+  if(pr&&pr.catch)pr.catch(function(){currentAudio=null;finish()});
+ }catch(e){finish()}
+}
+function speakText(text,lang,onend){
+ try{
+  var u=new SpeechSynthesisUtterance(text);
+  u.lang=(lang==="ur")?"ur-PK":"en-US";
+  u.rate=0.92;
+  var voices=speechSynthesis.getVoices();
+  var match=voices.filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf(lang==="ur"?"ur":"en")===0})[0];
+  if(match)u.voice=match;
+  u.onend=function(){if(onend)onend()};
+  u.onerror=function(){if(onend)onend()};
+  speechSynthesis.speak(u);
+ }catch(e){if(onend)onend()}
+}
+function speakUrdu(text,skillId){
+ if(autoDemoOn)return;
+ if(skillId&&SKILL_AUDIO_IDS[skillId]){playAudioFile("audio/skill_"+skillId+".mp3",null,text,"ur");return}
+ var found=null;
+ SKILLS.forEach(function(s){if(SKILL_AUDIO_IDS[s.id]&&(text.indexOf(s.ur)>=0||text.indexOf(s.urScript)>=0))found=s});
+ if(found){playAudioFile("audio/skill_"+found.id+".mp3",null,text,"ur");return}
+ if(text.indexOf("Mubarak")>=0||text.indexOf("مبارک")>=0){playAudioFile("audio/match_ur.mp3",null,text,"ur");return}
+ if(text.indexOf("khush amdeed")>=0||text.indexOf("خوش آمدید")>=0){playAudioFile("audio/welcome_ur.mp3",null,text,"ur");return}
+ speakText(text,"ur");
+}
+
+var voiceRec=null,voiceListening=false;
+function voiceInput(){
+ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ var btn=document.getElementById("speakBtn");
+ if(!SR){toast(LANG==="ur"?"آواز کی سہولت کے لیے کروم استعمال کریں۔ تب تک جملہ لکھیں یا نیچے والے جملے دبائیں۔":"Voice needs Chrome. Until then, type your sentence or tap a ready-made one below.");return}
+ if(voiceListening&&voiceRec){voiceRec.stop();return}
+ if(location.protocol==="file:"){
+  toast(LANG==="ur"?"نوٹ: فائل سے کھولنے پر کروم مائیک روک دیتا ہے۔ ویب لنک (https) پر آواز چلے گی۔":"Note: Chrome blocks the microphone on local files. Voice works over https (e.g. GitHub Pages). Trying anyway...");
+ }
+ var rec=new SR();
+ voiceRec=rec;
+ rec.lang=(LANG==="ur")?"ur-PK":"en-US";
+ rec.interimResults=true;
+ rec.continuous=false;
+ rec.maxAlternatives=1;
+ rec.onstart=function(){
+  voiceListening=true;
+  if(btn){btn.textContent=(LANG==="ur"?"سن رہا ہوں... بولیں":"Listening... speak now");btn.style.background="#b3402e";btn.style.color="#fff"}
+ };
+ rec.onresult=function(e){
+  var txt="";
+  for(var i=0;i<e.results.length;i++)txt+=e.results[i][0].transcript;
+  document.getElementById("aiText").value=txt;
+  if(e.results[e.results.length-1].isFinal)runAI();
+ };
+ rec.onerror=function(e){
+  var msgs={
+   "not-allowed":LANG==="ur"?"مائیک کی اجازت نہیں ملی۔ ایڈریس بار سے مائیک آن کریں۔":"Microphone permission blocked. Allow microphone in your browser address bar.",
+   "service-not-allowed":LANG==="ur"?"فائل پر آواز رکی ہوئی ہے۔ ویب لنک (https) پر کھولیں، یا جملہ لکھیں۔":"Voice blocked on local file. Use https (GitHub Pages), or type your sentence.",
+   "network":LANG==="ur"?"آواز کے لیے انٹرنیٹ چاہیے، یا جملہ لکھ دیں۔":"Voice needs internet. Check your connection, or type your sentence.",
+   "no-speech":LANG==="ur"?"آواز سنائی نہیں دی۔ دوبارہ کوشش کریں۔":"No voice heard. Speak closer to the mic and try again.",
+   "audio-capture":LANG==="ur"?"مائیک نہیں مل رہا۔":"No microphone found.",
+   "aborted":""
+  };
+  var m=msgs[e.error]||((LANG==="ur"?"آواز نہیں چلی: ":"Voice failed: ")+e.error);
+  if(m)toast(m);
+ };
+ rec.onend=function(){
+  voiceListening=false;voiceRec=null;
+  if(btn){btn.textContent=(LANG==="ur"?"بولیں":"Speak");btn.style.background="";btn.style.color=""}
+ };
+ try{rec.start()}catch(e){toast(LANG==="ur"?"آواز شروع نہیں ہوئی۔ دوبارہ کوشش کریں۔":"Voice could not start. Try again.")}
+}
+
+/* ============ BILINGUAL ENGLISH / REAL URDU (RTL) ============ */
+var LANG="en";
+var I18N={
+ en:{
+  subLogo:"Har hunar qeemati hota hai",tagline:"Har hunar qeemati hota hai.",navHelper:"Your Helper",navJoin:"Join",navComm:"Community",navPortal:"Credits Portal",navHow:"How It Works",
+  largeText:"Large Text",createCard:"Create Free Card",
+  eyebrow:"Pakistan · Area by Area · No Money Needed",
+  heroH1a:"Mohallay mein paisa nahi,",heroH1b:"waqt chalta hai.",
+  heroLead:"Fatima Aunty stitches beautifully, but her child cannot do maths — and there is no money for tuition. So she stitches for Shazia, Shazia cooks for Imran, Imran repairs Ali's cycle, and Ali teaches her child maths. Nobody paid anybody. That is Hunar Badlo: your skill is your money, and your time is your wealth.",
+  heroJoin:"Join Your Area",heroHelper:"Try Your Helper",watchDemo:"Watch Auto Demo",stopDemo:"Stop Auto Demo",
+  stMembers:"Members",stAreas:"Areas Active",stHours:"Hours Exchanged",stSaved:"Est. Saved",
+  liveChain:"Live Exchange Chain",liveChainSub:"Four neighbours. Zero rupees. Everyone got help.",moneySpent:"Money spent by all four",
+  offlineTag:"Works Without Internet",helperTitle:"Bol ke batao — hum samajh jayenge",
+  helperLead1:"Reading is hard? Just say or type what you need — in Roman Urdu, Urdu script, or English. For example",
+  helperLead2:"— we understand you, find the right skill, and fill your card automatically.",
+  optNeed:"Mujhe chahiye (I need)",optGive:"Main kar sakta/sakti hoon (I can do)",askHelper:"Ask Helper",speakBtn:"Speak",
+  joinKicker:"Join Hunar Badlo",joinH2:"Your card. Four easy steps. Done.",
+  joinLead:"No account. No phone number. Just pick your area, tap the picture of what you can do, tap the picture of what you need, and press one button.",
+  step1:"Apna ilaqa chunein / Choose your area",nickLbl:"Your nickname (optional)",cityLbl:"District / City",areaLbl:"Area / Mohalla / Sector",customAreaLbl:"Your area name",
+  step2:"Main ye kar sakta/sakti hoon — Skill you can give",step3:"Mujhe ye chahiye — Help you need",
+  seeMore:"Aur skills dekhein / See more skills",
+  customTitle:"Your skill is not in the list? Add your own — there is no limit.",
+  hr1:"About 1 hour = 1 credit",hr2:"About 2 hours = 2 credits",hr3:"About 3 hours = 3 credits",hr4:"About 4 hours = 4 credits",hr6:"About 6 hours = 6 credits",
+  addGive:"Add as my skill (I can do this)",addNeed:"Add as my need (I need this)",
+  creditRuleNote:"Waqt Credits follow each skill's actual typical duration (e.g., Maths: 1 hr = 1 credit, Cooking: 2 hrs = 2 credits, Stitching: 3 hrs = 3 credits). New members start with 3 free credits so you can receive help before you give.",
+  step4Lbl:"Find your neighbours",step4Btn:"4 — Mere log dhoondho / Find my people",listenUr:"Listen in Urdu",
+  matchKicker:"Smart Matching",acceptBtn:"Accept This Exchange",altBtn:"Show Another Match",parchiBtn:"Download Waqt Parchi (PNG)",
+  acceptNote:"Accepting creates a pending exchange in the Credits Portal. Credits move only after the work is confirmed complete.",simDemo:"Simulated confirmation in demo",
+  commKicker:"Community Board",commH2:"Your people, near you",commLead:"See who lives near you, what they can do, and what they need. Villages first, cities after.",demoMembers:"Demo data — sample members",
+  resetBtn:"Reset Demo Data",demoFoot:"Sample members are fictional and labelled as demo data, as required for honest prototyping.",
+  portalKicker:"Credits Portal",portalH2:"Every hour counts. Every credit is written down.",
+  portalLead:"Whoever gives more time earns more; whoever receives help spends credits. Everything is written here — so nobody only takes, and nobody is forgotten.",
+  viewAcct:"Viewing account",balTitle:"Waqt Credit Balance",floorLbl:"Floor: -3",topContrib:"Top Contributors",
+  pendingH3:"Pending Exchanges",pendingSub:"Work finished? Only then do credits move.",simConf:"Simulated confirmation",
+  historyH3:"Transaction History",areaCircH3:"Area-Wise Credit Circulation",areaCircSub:"Which areas are helping each other the most — and where new members are needed.",
+  howKicker:"How It Works",howH2:"Easy to use. Built with care.",
+  h1t:"Give your skill",h1p:"Silai, maths, cycle repair, cooking, farming, or doctor advice — whatever you know, someone near you needs it.",
+  h2t:"We understand your words",h2p:"Say or write what you need in Roman Urdu, Urdu script, or English — no reading English menus required.",
+  h3t:"We find your circle",h3p:"Sometimes two people swap directly. Sometimes three or four neighbours complete the circle, or credits bridge the gap.",
+  h4t:"Fair time-based credits",h4p:"Credits reflect actual work duration. You give more hours, you earn more. Balance floor of -3 keeps it fair for all.",
+  h5t:"From Tharparkar to Chitral",h5p:"165 districts across all of Pakistan with rural districts first — every village and mohalla is its own branch.",
+  h6t:"Made for people technology forgot",h6p:"No bank account. No password. No internet needed for core use. Just your skill, your neighbours, and your time.",
+  mlTag:"How Your Helper Understands",mlH3:"Transparent in-browser language helper",mlM:"Method",mlMv:"Multinomial Naive Bayes (from scratch in JS)",
+  mlT:"Training examples",mlC:"Skill classes",mlA:"Held-out test accuracy (live)",mlR:"Runs",mlRv:"100% offline in browser (no API key)",
+  mlNote:"Trained live at page load on labelled Roman Urdu, Urdu script, and English phrases across all 33 skills. Accuracy above is evaluated live on unseen held-out test phrases.",
+  honTag:"Honest Engineering",honH3:"Honest labels & prototype scope",
+  hon1:"Language understanding",hon1v:"Real Naive Bayes ML classifier",hon2:"Chain matching",hon2v:"Transparent graph cycle-search algorithm",
+  hon3:"Voice guide",hon3v:"Bundled MP3 Urdu & English recordings",hon4:"Sample members & rates",hon4v:"Fictional demo data, clearly labelled",
+  hon5:"Work confirmation",hon5v:"Simulated in single-device prototype",
+  honNote:"No phone number, bank account, or server upload is requested. Real-world deployment would add identity verification, safety vetting, and dispute resolution.",
+  footMsg:"Technology forgot these people. But they never forgot each other.",
+  footNotes:"Prototype Notes",footNotesP:"Demo data is fictional and labelled. Savings are estimates from sample rates. Confirmation is simulated in this demo. Core features work without internet.",
+  footRule:"Rule of the Bank",footRuleP:"Your skill is your money. Actual hours given = Waqt Credits earned. Every skill. Every person. Equal dignity."
+ },
+ ur:{
+  subLogo:"ہر ہنر قیمتی ہوتا ہے",tagline:"ہر ہنر قیمتی ہوتا ہے۔",navHelper:"آپ کا مددگار",navJoin:"شامل ہوں",navComm:"برادری",navPortal:"کریڈٹ پورٹل",navHow:"یہ کیسے کام کرتا ہے",
+  largeText:"بڑا متن",createCard:"مفت کارڈ بنائیں",
+  eyebrow:"پورا پاکستان · ہر گاؤں، ہر محلہ · پیسے کی ضرورت نہیں",
+  heroH1a:"محلے میں پیسہ نہیں،",heroH1b:"وقت چلتا ہے۔",
+  heroLead:"فاطمہ آنٹی سلائی میں استاد ہیں، مگر ان کے بچے کو ریاضی نہیں آتی اور ٹیوشن کے پیسے نہیں ہیں۔ تو وہ شازیہ کے کپڑے سیتی ہیں، شازیہ عمران کے لیے کھانا پکاتی ہے، عمران علی کی سائیکل ٹھیک کرتا ہے، اور علی ان کے بچے کو ریاضی پڑھاتا ہے۔ کسی نے کسی کو ایک روپیہ نہیں دیا۔ یہی ہنر بدلو ہے: یہاں آپ کا ہنر آپ کا پیسہ ہے، اور آپ کا وقت آپ کی دولت۔",
+  heroJoin:"اپنے علاقے میں شامل ہوں",heroHelper:"آپ کا مددگار آزمائیں",watchDemo:"خودکار ڈیمو دیکھیں",stopDemo:"ڈیمو روکیں",
+  stMembers:"ارکان",stAreas:"فعال علاقے",stHours:"تبادلہ شدہ گھنٹے",stSaved:"تخمینی بچت",
+  liveChain:"چار پڑوسیوں کی کہانی",liveChainSub:"یہ چار پڑوسی ہیں۔ چاروں کو مدد مل گئی، اور کسی نے ایک روپیہ نہیں دیا۔",moneySpent:"چاروں کا خرچ",
+  offlineTag:"انٹرنیٹ کے بغیر چلتا ہے",helperTitle:"بول کر بتاؤ — ہم سمجھ جائیں گے",
+  helperLead1:"اگر پڑھنا مشکل ہے تو کوئی بات نہیں۔ بس اردو، رومن اردو یا انگریزی میں بتا دیں کہ آپ کو کیا چاہیے۔ جیسے:",
+  helperLead2:"— تو ہم آپ کی بات سمجھ جائیں گے، صحیح ہنر ڈھونڈ دیں گے، اور آپ کا کارڈ خود بھر دیں گے۔",
+  optNeed:"مجھے چاہیے",optGive:"میں یہ کر سکتا / سکتی ہوں",askHelper:"مددگار سے پوچھیں",speakBtn:"بولیں",
+  joinKicker:"ہنر بدلو میں شامل ہوں",joinH2:"آپ کا کارڈ۔ چار آسان قدم۔ بس!",
+  joinLead:"نہ اکاؤنٹ، نہ فون نمبر۔ بس اپنا علاقہ چنیں، اپنے ہنر کی تصویر دبائیں، اپنی ضرورت کی تصویر دبائیں، اور بٹن دبا دیں۔",
+  step1:"اپنا علاقہ چنیں",nickLbl:"آپ کا نام (اختیاری)",cityLbl:"ضلع / شہر",areaLbl:"علاقہ / محلہ / سیکٹر",customAreaLbl:"آپ کے علاقے کا نام",
+  step2:"میں یہ کر سکتا / سکتی ہوں — اپنا ہنر چنیں",step3:"مجھے یہ چاہیے — اپنی ضرورت چنیں",
+  seeMore:"مزید ہنر دیکھیں",
+  customTitle:"آپ کا ہنر فہرست میں نہیں؟ اپنا ہنر خود شامل کریں — کوئی حد نہیں۔",
+  hr1:"تقریباً ۱ گھنٹہ = ۱ کریڈٹ",hr2:"تقریباً ۲ گھنٹے = ۲ کریڈٹ",hr3:"تقریباً ۳ گھنٹے = ۳ کریڈٹ",hr4:"تقریباً ۴ گھنٹے = ۴ کریڈٹ",hr6:"تقریباً ۶ گھنٹے = ۶ کریڈٹ",
+  addGive:"میرے ہنر میں شامل کریں",addNeed:"میری ضرورت میں شامل کریں",
+  creditRuleNote:"وقت کریڈٹ ہر کام کے اصل وقت کے مطابق ملتے ہیں (ریاضی ۱ گھنٹہ = ۱ کریڈٹ، کھانا ۲ گھنٹے = ۲ کریڈٹ، سلائی ۳ گھنٹے = ۳ کریڈٹ)۔ نئے ارکان کو شروع میں ۳ مفت کریڈٹ ملتے ہیں۔",
+  step4Lbl:"اپنے قریبی لوگ ڈھونڈیں",step4Btn:"۴ — میرے لوگ ڈھونڈو",listenUr:"اردو میں سنیں",
+  matchKicker:"ذہین میچنگ",acceptBtn:"یہ تبادلہ قبول کریں",altBtn:"دوسرا میچ دکھائیں",parchiBtn:"وقت پرچی ڈاؤن لوڈ کریں (PNG)",
+  acceptNote:"قبول کرنے سے کریڈٹ پورٹل میں زیر التوا تبادلہ بن جاتا ہے۔ کریڈٹ صرف کام کی تصدیق کے بعد منتقل ہوتے ہیں۔",simDemo:"ڈیمو میں فرضی تصدیق",
+  commKicker:"برادری بورڈ",commH2:"آپ کے اپنے لوگ، آپ کے قریب",commLead:"دیکھیں کون آپ کے قریب رہتا ہے، کیا کر سکتا ہے، اور کس چیز کی ضرورت ہے۔ گاؤں پہلے، شہر بعد میں۔",demoMembers:"ڈیمو ڈیٹا — نمونہ ارکان",
+  resetBtn:"ڈیمو ڈیٹا دوبارہ شروع کریں",demoFoot:"نمونہ ارکان فرضی ہیں اور ایمانداری کے لیے ڈیمو ڈیٹا کے طور پر نشان زد ہیں۔",
+  portalKicker:"کریڈٹ پورٹل",portalH2:"ہر گھنٹے کی قدر ہے۔ ہر کریڈٹ لکھا جاتا ہے۔",
+  portalLead:"جو زیادہ وقت دے وہ زیادہ کمائے، جو مدد لے وہ کریڈٹ خرچ کرے۔ سب کچھ یہاں درج ہے تاکہ کوئی صرف لیتا نہ رہے اور کوئی بھولا نہ جائے۔",
+  viewAcct:"اکاؤنٹ دیکھ رہے ہیں",balTitle:"وقت کریڈٹ بیلنس",floorLbl:"کم از کم حد: ۳-",topContrib:"نمایاں ارکان",
+  pendingH3:"زیر التوا تبادلے",pendingSub:"کام مکمل ہوا؟ تبھی کریڈٹ منتقل ہوں گے۔",simConf:"فرضی تصدیق",
+  historyH3:"لین دین کی تاریخ",areaCircH3:"علاقہ وار کریڈٹ گردش",areaCircSub:"کون سے علاقے سب سے زیادہ ایک دوسرے کی مدد کر رہے ہیں — اور نئے ارکان کہاں چاہئیں۔",
+  howKicker:"یہ کیسے کام کرتا ہے",howH2:"استعمال میں آسان، خلوص سے بنایا گیا۔",
+  h1t:"اپنا ہنر دیں",h1p:"سلائی، ریاضی، سائیکل مرمت، کھانا، کھیتی یا ڈاکٹر کا مشورہ — جو بھی آپ جانتے ہیں، آپ کے قریب کسی کو اس کی ضرورت ہے۔",
+  h2t:"ہم آپ کے الفاظ سمجھتے ہیں",h2p:"اردو، رومن اردو یا انگریزی میں بولیں یا لکھیں — انگریزی مینو پڑھنے کی ضرورت نہیں۔",
+  h3t:"ہم آپ کا دائرہ ڈھونڈتے ہیں",h3p:"کبھی دو لوگ براہ راست ملتے ہیں، کبھی تین یا چار پڑوسی دائرہ مکمل کرتے ہیں، یا کریڈٹ مدد کرتے ہیں۔",
+  h4t:"وقت کے مطابق منصفانہ کریڈٹ",h4p:"کریڈٹ کام کے اصل گھنٹوں کے مطابق ہیں۔ زیادہ وقت دیں، زیادہ کمائیں۔ منفی ۳ کی حد سب کے لیے انصاف رکھتی ہے۔",
+  h5t:"تھرپارکر سے چترال تک",h5p:"پاکستان کے ۱۶۵ اضلاع، دیہی علاقے سب سے پہلے — ہر گاؤں اور محلہ اپنا ہنر بدلو ہے۔",
+  h6t:"جنہیں ٹیکنالوجی بھول گئی",h6p:"نہ بینک اکاؤنٹ، نہ پاس ورڈ، نہ انٹرنیٹ کی شرط۔ بس آپ کا ہنر، آپ کے پڑوسی اور آپ کا وقت۔",
+  mlTag:"مددگار کیسے سمجھتا ہے",mlH3:"براؤزر میں چلنے والا شفاف ماڈل",mlM:"طریقہ",mlMv:"جاوا اسکرپٹ میں بنایا گیا نائیو بیز کلاسیفائر",
+  mlT:"تربیتی مثالیں",mlC:"ہنر کی اقسام",mlA:"ٹیسٹ درستگی (براہ راست)",mlR:"چلتا ہے",mlRv:"مکمل آف لائن (بغیر کسی API کے)",
+  mlNote:"یہ ماڈل صفحہ کھلتے ہی تمام ۳۳ ہنروں کے اردو، رومن اردو اور انگریزی جملوں پر تربیت پاتا ہے اور نئے ٹیسٹ جملوں پر درستگی دکھاتا ہے۔",
+  honTag:"ایماندارانہ انجینئرنگ",honH3:"صاف اور سچی وضاحت",
+  hon1:"زبان سمجھنا",hon1v:"حقیقی نائیو بیز مشین لرننگ ماڈل",hon2:"چین میچنگ",hon2v:"شفاف گراف سرچ الگورتھم",
+  hon3:"آواز کی رہنمائی",hon3v:"ریکارڈ شدہ اردو اور انگریزی آڈیو",hon4:"نمونہ ارکان و نرخ",hon4v:"فرضی ڈیمو ڈیٹا، واضح طور پر درج",
+  hon5:"کام کی تصدیق",hon5v:"پروٹوٹائپ میں فرضی تصدیق",
+  honNote:"کوئی فون نمبر، بینک اکاؤنٹ یا ذاتی معلومات سرور پر نہیں بھیجی جاتیں۔ عملی نفاذ میں شناخت اور حفاظت کے نظام شامل ہوں گے۔",
+  footMsg:"ٹیکنالوجی ان لوگوں کو بھول گئی تھی۔ لیکن یہ لوگ ایک دوسرے کو کبھی نہیں بھولے۔ یہی ہنر بدلو ہے۔",
+  footNotes:"پروٹوٹائپ نوٹس",footNotesP:"ڈیمو ڈیٹا فرضی اور نشان زد ہے۔ بچت کے اعداد تخمینی ہیں۔ تصدیق ڈیمو میں فرضی ہے۔ بنیادی سہولیات انٹرنیٹ کے بغیر چلتی ہیں۔",
+  footRule:"بینک کا اصول",footRuleP:"آپ کا ہنر آپ کا پیسہ ہے۔ دیے گئے اصل گھنٹے = کمائے گئے وقت کریڈٹ۔ ہر ہنر، ہر انسان برابر ہے۔"
+ }
+};
+var PH_I18N={
+ en:{
+  aiText:"e.g. meri cycle kharab hai, theek karwani hai",
+  nick:"e.g. Ahmed Bhai — or leave blank",
+  customArea:"e.g. Street 12, Model Town",
+  customSkillName:"e.g. Cake making, AC repair, Urdu tutoring...",
+  fSearch:"Search name or skill..."
+ },
+ ur:{
+  aiText:"مثال: میری سائیکل خراب ہے، ٹھیک کروانی ہے",
+  nick:"مثال: احمد بھائی — یا خالی چھوڑ دیں",
+  customArea:"مثال: گلی ۱۲، ماڈل ٹاؤن",
+  customSkillName:"مثال: کیک بنانا، اے سی مرمت، اردو پڑھانا...",
+  fSearch:"نام یا ہنر تلاش کریں..."
+ }
+};
+function rebuildSkillGrids(){
+ var giveOpen=document.getElementById("giveGrid").classList.contains("show-all");
+ var needOpen=document.getElementById("needGrid").classList.contains("show-all");
+ document.getElementById("giveGrid").innerHTML=skillGridHTML("give");
+ document.getElementById("needGrid").innerHTML=skillGridHTML("need");
+ if(giveOpen)expandGrid("give");
+ if(needOpen)expandGrid("need");
+}
+function applyLang(){
+ document.documentElement.lang=LANG;
+ document.documentElement.dir=(LANG==="ur"?"rtl":"ltr");
+ document.body.classList.toggle("urdu",LANG==="ur");
+ var dict=I18N[LANG];
+ document.querySelectorAll("[data-t]").forEach(function(el){
+  var k=el.getAttribute("data-t");
+  if(k==="watchDemo"&&autoDemoOn)el.textContent=dict.stopDemo;
+  else if(dict[k]!==undefined)el.textContent=dict[k];
+ });
+ var ph=PH_I18N[LANG];
+ Object.keys(ph).forEach(function(id){
+  var el=document.getElementById(id);
+  if(el)el.setAttribute("placeholder",ph[id]);
+ });
+ document.getElementById("guideLabel").textContent=(LANG==="ur")?"رہنمائی سنیں":"Listen to Guide";
+ document.getElementById("guideStop").textContent=(LANG==="ur")?"روکیں":"Stop";
+ document.querySelectorAll(".listen-label").forEach(function(el){el.textContent=(LANG==="ur")?"سنیں — پڑھ کر سناؤ":"Listen — read it to me"});
+ document.getElementById("langEn").classList.toggle("active",LANG==="en");
+ document.getElementById("langUr").classList.toggle("active",LANG==="ur");
+}
+function setLang(l,keepAudio){
+ if(!keepAudio&&typeof stopGuide==="function")stopGuide();
+ LANG=l;
+ rebuildSkillGrids();
+ fillCities();
+ if(selGive)pickSkill("give",selGive,true);
+ if(selNeed)pickSkill("need",selNeed,true);
+ applyLang();
+ renderAll();
+ if(document.getElementById("aiResult").style.display==="block"&&document.getElementById("aiText").value.trim())runAI(true);
+ if(!keepAudio)toast(l==="ur"?"زبان اردو میں تبدیل ہو گئی":"Language switched to English");
+}
+
+/* ============ VOICE GUIDE ============ */
+var GUIDE_STEPS=[
+ {target:"top",
+  en:"Welcome to Hunar Badlo! Har hunar qeemati hota hai. Here, money does not work. Time works. Help someone, earn Waqt Credits for your hours, and spend those credits on the help you need.",
+  ur:"ہنر بدلو میں خوش آمدید! ہر ہنر قیمتی ہوتا ہے۔ یہاں پیسہ نہیں چلتا، وقت چلتا ہے۔ کسی کی مدد کریں، اپنے گھنٹوں کے مطابق وقت کریڈٹ کمائیں، اور انہی سے اپنا کام کروائیں۔"},
+ {target:"ai",
+  en:"This is your helper. Just write or say what you need, like meri cycle kharab hai, and your helper finds the right skill and fills your card.",
+  ur:"یہ آپ کا مددگار ہے۔ بس لکھیں یا بولیں کہ آپ کو کیا چاہیے، جیسے میری سائیکل خراب ہے۔ مددگار سمجھ جائے گا، صحیح ہنر ڈھونڈے گا، اور آپ کا کارڈ خود بھر دے گا۔"},
+ {target:"join",
+  en:"Now make your card in four simple steps: choose your area, tap what you can give, tap what you need, and press Find my people.",
+  ur:"اب چار آسان قدموں میں اپنا کارڈ بنائیں: اپنا علاقہ چنیں، اپنے ہنر کی تصویر دبائیں، اپنی ضرورت کی تصویر دبائیں، اور بڑا بٹن دبا دیں۔"},
+ {target:"community",
+  en:"These are your people across Pakistan — villages first, cities after. See what your neighbours can do and what they need.",
+  ur:"یہ پورے پاکستان کے گاؤں اور شہروں کے لوگ ہیں۔ دیکھیں آپ کے پڑوسی کیا کر سکتے ہیں اور انہیں کیا چاہیے۔"},
+ {target:"portal",
+  en:"This is your Credits Portal. Your balance, pending exchanges, and complete history live here. Credits move only after work is confirmed done.",
+  ur:"یہ آپ کا کریڈٹ پورٹل ہے۔ آپ کا بیلنس، زیر التوا تبادلے اور مکمل تاریخ یہاں ہے۔ کریڈٹ صرف کام مکمل ہونے کی تصدیق پر منتقل ہوتے ہیں۔"},
+ {target:"how",
+  en:"Remember our rule: your skill is your money, and your time is your wealth. Every skill and every person has equal dignity. Thank you!",
+  ur:"ہمارا اصول یاد رکھیں: آپ کا ہنر آپ کا پیسہ ہے اور آپ کا وقت آپ کی دولت۔ ہر ہنر اور ہر انسان برابر ہے۔ شکریہ!"}
+];
+var guideIdx=-1,guideOn=false;
+function clearGuideHighlight(){document.querySelectorAll(".guide-highlight").forEach(function(el){el.classList.remove("guide-highlight")})}
+function startGuide(){
+ stopGuide();
+ guideOn=true;guideIdx=0;
+ toast(LANG==="ur"?"رہنمائی شروع ہو گئی ہے":"Voice guide started");
+ playGuideStep();
+}
+function playGuideStep(){
+ if(!guideOn||guideIdx>=GUIDE_STEPS.length){guideOn=false;clearGuideHighlight();return}
+ var step=GUIDE_STEPS[guideIdx];
+ var el=document.getElementById(step.target);
+ clearGuideHighlight();
+ if(el){el.classList.add("guide-highlight");el.scrollIntoView({behavior:"smooth",block:"start"})}
+ setTimeout(function(){
+  if(!guideOn)return;
+  var src="audio/guide_"+(LANG==="ur"?"ur":"en")+"_"+(guideIdx+1)+".mp3";
+  playAudioFile(src,function(){
+   if(!guideOn)return;
+   guideIdx++;playGuideStep();
+  },LANG==="ur"?step.ur:step.en,LANG);
+ },500);
+}
+function stopGuide(){
+ guideOn=false;guideIdx=-1;clearGuideHighlight();
+ if(currentAudio){try{currentAudio.pause()}catch(e){}currentAudio=null}
+ try{speechSynthesis.cancel()}catch(e){}
+}
+function readSection(target){
+ stopGuide();
+ var step=GUIDE_STEPS.filter(function(s){return s.target===target})[0];
+ if(!step)return;
+ var el=document.getElementById(target);
+ if(el){el.classList.add("guide-highlight");el.scrollIntoView({behavior:"smooth",block:"start"})}
+ setTimeout(function(){
+  var idx=GUIDE_STEPS.indexOf(step)+1;
+  playAudioFile("audio/guide_"+(LANG==="ur"?"ur":"en")+"_"+idx+".mp3",function(){clearGuideHighlight()},LANG==="ur"?step.ur:step.en,LANG);
+ },350);
+}
+function addListenButtons(){
+ ["ai","join","community","portal","how"].forEach(function(id){
+  var sec=document.getElementById(id);if(!sec)return;
+  var head=sec.querySelector(".sec-head")||sec.querySelector(".ai-panel");
+  if(!head||head.querySelector(".listen-btn"))return;
+  var b=document.createElement("button");
+  b.className="listen-btn";b.type="button";
+  b.innerHTML='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span class="listen-label">Listen — read it to me</span>';
+  b.onclick=(function(t){return function(){readSection(t)}})(id);
+  head.appendChild(b);
+ });
+}
+
+/* ============ AUTO DEMO (AWAITS FULL NARRATION AUDIO, ZERO INTERRUPTIONS) ============ */
+var autoDemoOn=false,demoRunId=0;
+function demoSleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function demoCaption(step,text){
+ var c=document.getElementById("demoCaption");
+ c.innerHTML="<small>"+(LANG==="ur"?("خودکار ڈیمو · مرحلہ "+step+" / 7"):("Auto Demo · Step "+step+" / 7"))+"</small>"+esc(text);
+ c.classList.add("show");
+}
+function hideDemoCaption(){document.getElementById("demoCaption").classList.remove("show")}
+function demoPlayAudio(src,minMs){
+ return new Promise(function(resolve){
+  var done=false,audioEnded=false,minReached=false;
+  function maybeDone(){if(!done&&audioEnded&&minReached){done=true;resolve()}}
+  setTimeout(function(){minReached=true;maybeDone()},minMs||2500);
+  /* Safety max timeout (24s) in case headless browser stalls media */
+  setTimeout(function(){if(!done){done=true;resolve()}},24000);
+  playAudioFile(src,function(){audioEnded=true;maybeDone()});
+ });
+}
+async function startAutoDemo(){
+ var btn=document.getElementById("autoDemoBtn");
+ if(autoDemoOn){
+  autoDemoOn=false;demoRunId++;stopGuide();hideDemoCaption();
+  if(btn)btn.textContent=I18N[LANG].watchDemo;
+  toast(LANG==="ur"?"خودکار ڈیمو روک دیا گیا۔":"Auto demo stopped.");
+  return;
+ }
+ var runId=++demoRunId;
+ stopGuide();
+ autoDemoOn=true;
+ if(btn)btn.textContent=I18N[LANG].stopDemo;
+ var startLang=LANG;
+ resetDemo();
+ function alive(){return autoDemoOn&&demoRunId===runId}
+ try{
+  /* Step 1: Story intro */
+  demoCaption(1,startLang==="ur"?"السلام علیکم! ہنر بدلو کی کہانی سنو۔ ہر ہنر قیمتی ہوتا ہے۔ فاطمہ آنٹی سلائی میں استاد ہیں، بچے کو ریاضی نہیں آتی، اور پیسہ ہے نہیں۔":"Hello! Welcome to Hunar Badlo — Har hunar qeemati hota hai. Fatima Aunty stitches, her child needs maths, and there is no money for tuition. What happens next?");
+  document.getElementById("top").scrollIntoView({behavior:"smooth"});
+  await demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_1.mp3",4000);
+  if(!alive())throw 0;
+
+  /* Step 2: Language helper */
+  demoCaption(2,startLang==="ur"?"پہلا قدم: فاطمہ آنٹی بولتی ہیں، بچے کو ریاضی پڑھانا ہے۔ مددگار سمجھ گیا۔ پڑھنا ضروری نہیں۔":"Step one: she says her need aloud. Our helper understands — no reading needed.");
+  document.getElementById("ai").scrollIntoView({behavior:"smooth"});
+  var p2=demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_2.mp3",5000);
+  await demoSleep(800);if(!alive())throw 0;
+  var phrase="bachay ko maths parhana hai",input=document.getElementById("aiText");
+  document.getElementById("aiMode").value="need";input.value="";
+  for(var i=0;i<phrase.length;i++){if(!alive())throw 0;input.value+=phrase[i];await demoSleep(45)}
+  await demoSleep(350);if(!alive())throw 0;
+  runAI(true);
+  await p2;if(!alive())throw 0;
+
+  /* Step 3: Card creation */
+  demoCaption(3,startLang==="ur"?"دوسرا قدم: کارڈ بنتا ہے۔ سلائی ۳ گھنٹے، ریاضی ۱ گھنٹہ۔ بس تصویروں پر دبانا ہے۔":"Step two: her card is created using picture skills and actual job hours.");
+  var p3=demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_3.mp3",4500);
+  applyAI("need","maths",true);
+  await demoSleep(900);if(!alive())throw 0;
+  document.getElementById("nick").value="Demo User";
+  document.getElementById("citySel").value="Islamabad";fillAreas();
+  document.getElementById("areaSel").value="G-9";
+  pickSkill("give","silai",true);
+  await p3;if(!alive())throw 0;
+
+  /* Step 4: 4-person chain match */
+  demoCaption(4,startLang==="ur"?"تیسرا قدم: شازیہ کو سلائی چاہیے، عمران کو کھانا، علی کی سائیکل خراب ہے اور علی ریاضی پڑھاتا ہے۔ دائرہ مکمل!":"Step three: Shazia, Imran, and Ali complete the four-person circle!");
+  var p4=demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_4.mp3",5000);
+  joinAndMatch();
+  await p4;if(!alive())throw 0;
+
+  /* Step 5: Accept exchange */
+  demoCaption(5,startLang==="ur"?"چوتھا قدم: چاروں راضی ہیں۔ کسی نے کسی کو پیسہ نہیں دیا۔":"Step four: all four agree. Nobody pays anybody.");
+  var p5=demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_5.mp3",3500);
+  acceptMatch();
+  await p5;if(!alive())throw 0;
+
+  /* Step 6: Confirm work & credits move */
+  demoCaption(6,startLang==="ur"?"پانچواں قدم: کام مکمل، کریڈٹ چل پڑے۔ جتنا وقت دیا اتنے کریڈٹ ملے۔":"Step five: work confirmed complete and credits move fairly by time given.");
+  var p6=demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_6.mp3",4000);
+  if(state.pending.length)confirmPending(0);
+  await p6;if(!alive())throw 0;
+
+  /* Step 7: Switch to full Urdu experience */
+  setLang("ur",true);
+  demoCaption(7,"آخری بات: یہی بینک اردو میں بھی ہے، گاؤں گاؤں، پورا پاکستان۔ ٹیکنالوجی بھول گئی، یہ لوگ نہیں بھولے۔ شکریہ!");
+  document.getElementById("top").scrollIntoView({behavior:"smooth"});
+  await demoPlayAudio("audio/demo_"+(startLang==="ur"?"ur":"en")+"_7.mp3",4500);
+ }catch(e){}
+ if(demoRunId===runId){
+  autoDemoOn=false;hideDemoCaption();
+  if(btn)btn.textContent=I18N[LANG].watchDemo;
+ }
+}
+
+/* ============ UNLIMITED CUSTOM SKILLS (PERSISTED + VISIBLE + MULTILINGUAL) ============ */
+function addCustomSkill(kind){
+ var ur=LANG==="ur";
+ var inp=document.getElementById("customSkillName");
+ var name=inp.value.trim();
+ if(!name){toast(ur?"پہلے اپنے ہنر کا نام لکھیں۔":"Write your skill name first.");return}
+ var hrs=parseInt(document.getElementById("customSkillHours").value,10)||1;
+ var slug=name.toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
+ var id="custom_"+(slug||"skill")+"_"+(Date.now()%100000);
+ var s={id:id,name:name,ur:name,mono:"MY",color:"#065f46",urScript:name,job:hrs,rate:600,img:"images/community.jpg",custom:true};
+ state.customSkills.push(s);
+ SKILLS.push(s);
+ TRAIN[id]=[name,name,name];
+ trainNB();
+ save();
+ rebuildSkillGrids();
+ expandGrid("give");expandGrid("need");
+ fillCities();
+ if(selGive&&kind!=="give")pickSkill("give",selGive,true);
+ if(selNeed&&kind!=="need")pickSkill("need",selNeed,true);
+ pickSkill(kind,id,true);
+ inp.value="";
+ updateMetrics();
+ var newCard=document.querySelector('.skill[data-kind="'+kind+'"][data-id="'+id+'"]');
+ if(newCard)newCard.scrollIntoView({behavior:"smooth",block:"nearest"});
+ toast((ur?"آپ کا ہنر شامل ہو گیا: ":"Your skill is added: ")+name);
+}
+
+/* ============ INIT ============ */
+rebuildSkillGrids();
+document.getElementById("aiText").addEventListener("keydown",function(e){if(e.key==="Enter")runAI()});
+fillCities();
+addListenButtons();
+applyLang();
+renderAll();
+pickSkill("give","silai",true);
+pickSkill("need","maths",true);
+</script>
+</body>
+</html>
